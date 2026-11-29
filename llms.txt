@@ -26,6 +26,7 @@
 - [申請遺囑認證書：步驟、所需文件與費用](https://garrick-ai.github.io/wanyi/guides/hk-grant-of-probate.html): 家人離世留下平安紙（遺囑），遺囑執行人要向高等法院遺產承辦處申請遺囑認證書（Grant of Probate）。整理執行人誓章表格 W1.1a／W1.1b、N2.1 資產及負債清單、所需文件、法庭費用 265 元、7 日等候期，以及執行人放棄時點處理。附社區法網及政府來源。
 - [未成年子女監護人：點樣在遺囑中委任？](https://garrick-ai.github.io/wanyi/guides/hk-guardian-for-children-in-will.html): 父母萬一離世，未滿 18 歲的子女由誰照顧？香港可在平安紙（遺囑）或勞福局標準表格委任監護人：兩名見證人、被委任人接受、何時自動生效、尚存父母的權利及子女遺產信託。附《未成年人監護條例》及社區法網來源。
 - [監護委員會與監護令：家人無法自己作決定時](https://garrick-ai.github.io/wanyi/guides/hk-guardianship-board-order.html): 家人有認知障礙症或智障、無法自己作決定，甚麼時候要向監護委員會申請監護令？誰可以申請、兩份醫生報告與 14 日期限、聆訊、監護人權力、緊急監護令及有效期，附社署及社區法網來源。
+- [家人入院時要準備甚麼資料：緊急聯絡與病歷](https://garrick-ai.github.io/wanyi/guides/hk-hospital-admission-info.html): 屋企人入院要準備甚麼？一文整理香港公立醫院入院要帶的身份證明及住址文件、私家藥物與化驗報告、過敏紀錄、緊急聯絡人，HA Go「照顧者」功能，2026 年住院每日 300 元收費及 1 萬元全年上限，以及家人代申請病歷副本的條件。
 - [香港點樣立平安紙？有效遺囑的要求、見證人與存放](https://garrick-ai.github.io/wanyi/guides/hk-how-to-make-a-will.html): 在香港自己寫平安紙有效嗎？立遺囑要符合甚麼要求、兩名見證人要注意甚麼、受益人可否做見證人、結婚後遺囑會否失效，以及平安紙應放在哪裡讓家人找到。附社區法網及《遺囑條例》來源。
 - [家庭重要文件清單：應該放在哪裡、要讓誰知道](https://garrick-ai.github.io/wanyi/guides/hk-important-family-documents.html): 香港家庭重要文件清單：身分證明、遺囑（平安紙）、持久授權書、預設醫療指示、銀行、保險、強積金及樓契應放在哪裡、要讓誰知道？附銀行保管箱開箱規定及遺囑正本遺失的後果，引用社區法網及積金局資料。
 - [沒有遺囑，遺產點樣分？香港無遺囑遺產的分配次序](https://garrick-ai.github.io/wanyi/guides/hk-intestacy-distribution.html): 香港人離世沒有平安紙，遺產怎樣分？按《無遺囑者遺產條例》（第 73 章）整理配偶、子女、父母、兄弟姊妹的分配次序，配偶可得的港幣 50 萬／100 萬元、同居伴侶的處境，以及誰可申請遺產管理書。附社區法網來源。
