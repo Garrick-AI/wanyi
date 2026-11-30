@@ -2,6 +2,8 @@
 
 按次序寫，寫完喺題目前面加 [x]，並填上檔名。
 
+**萬一手冊推介框（.cta）位置（2026-11-30 起）：** 放喺「簡單答案」嗰段之後、目錄（`<div class="card toc">`）之前，唔好放喺中段。框入面第一行係 `<span class="tag">萬一手冊</span>`，CSS 跟範本最新版（`.cta .tag` 等）。
+
 - [x] 香港家人離世後首 30 日手續清單 — hk-after-death-checklist.html
 - [x] 家人離世後如何申索強積金 — hk-mpf-after-death.html
 - [x] 持久授權書點樣辦 — hk-enduring-power-of-attorney.html
