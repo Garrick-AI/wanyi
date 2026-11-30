@@ -28,7 +28,7 @@
 - [x] 家庭重要文件清單：應該放在哪裡、要讓誰知道 — hk-important-family-documents.html
 - [x] 喪禮流程與安排：由醫院到出殯 — hk-funeral-arrangements.html
 - [x] 家人入院時要準備甚麼資料：緊急聯絡與病歷 — hk-hospital-admission-info.html
-- [ ] 認知障礙症初期：家人可以做的財務及法律準備
+- [x] 認知障礙症初期：家人可以做的財務及法律準備 — hk-dementia-early-legal-financial-planning.html
 - [ ] 遺囑執行人的責任：被委任後要做甚麼
 - [ ] 職業退休計劃（ORSO）與強積金：受益人安排的分別
 - [ ] 公務員或資助機構長俸：家屬撫恤金申請
