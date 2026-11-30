@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">家人離世後，信用卡月結單、私人貸款的催款信仍會寄到家中，有時甚至有收數電話打來。很多人第一個問題是：「我是否要替爸爸媽媽還錢？」本文根據社區法網（CLIC）、銀行公會《銀行營運守則》及銀行的身故處理指引，整理已故家人的債務應該怎樣處理。</p>
 
     <p><strong>簡單而言：</strong>已故家人的信用卡結欠和其他債務，由<strong>遺囑執行人或遺產管理人以死者的遺產償還</strong>，子女或配偶一般<strong>無須用自己的錢還</strong>。例外情況是你本身是該筆債務的<strong>擔保人、聯名借款人或主卡持有人</strong>。執行人必須在分配遺產前先償還或預留款項清還債務，並可按《受託人條例》第29條在憲報及報章刊登通知，給予債權人<strong>至少兩個月</strong>申索。如遺產不足以還清所有債務，須按法例次序償還，不足之數一般不會轉嫁到家人身上。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>家人知道你有哪些信用卡和貸款嗎？</h3>
+      <p>欠款不知道，就無從處理；資產不知道，就可能被遺漏。<br>萬一手冊以一問一答的方式，帶你把銀行、信用卡、貸款和保險資料整理成一本手冊，所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -159,12 +170,6 @@
       <li><strong>有餘額會退回遺產：</strong>如卡內有多繳的款項，會在債務清還後退回遺產，一般須出示遺囑認證書或遺產管理書等文件。</li>
     </ul>
     <p>信用卡利息很高，而申請遺囑認證或遺產管理書可能要幾個月，複雜個案更超過一年。社區法網指出，擬任的遺產代理人可先用自己的錢清還信用卡結欠，日後再由遺產發還，對遺囑執行人而言尤其如此。是否這樣做，宜先考慮遺產是否足夠還清所有債務（見第 4 節）。</p>
-
-    <div class="cta">
-      <h3>家人知道你有哪些信用卡和貸款嗎？</h3>
-      <p>欠款不知道，就無從處理；資產不知道，就可能被遺漏。<br>萬一手冊以一問一答的方式，帶你把銀行、信用卡、貸款和保險資料整理成一本手冊，所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s3"><span class="n">3</span>私人貸款、透支與按揭</h2>
     <p>不同類型的借貸，在借款人離世後處理方法並不相同。以下以滙豐的身故處理指引為例，個別銀行做法或有分別：</p>

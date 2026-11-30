@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">很多香港夫妻、父母與子女都是「聯名買樓」。平日大家未必在意契約上寫的是哪一種業權，但當其中一位業主離世，這一個字眼就決定了層樓會直接歸另一方，還是要經過遺產承辦程序。</p>
 
     <p><strong>簡單答案：</strong>以<strong>聯權共有</strong>（Joint Tenancy）持有的物業，一位業主離世後，其權益會按「生者取得權」自動歸尚存的業主，不受遺囑影響，尚存者一般只須把死亡證明書送交土地註冊處註冊。以<strong>分權共有</strong>（Tenancy in Common）持有的物業，離世業主所佔的份額屬於其遺產，要先申請遺囑認證書或遺產管理書，再按遺囑或《無遺囑者遺產條例》分配。想知道自己屬哪一種，可查閱土地登記冊的業主資料。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>契約放在哪裡？家人知道嗎？</h3>
+      <p>物業的轉讓契、按揭資料、律師行聯絡和保險，家人在需要時往往一時找不到。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -168,12 +179,6 @@
       <li>遺產稅已於 <strong>2006 年 2 月 11 日</strong>起取消，此日或以後離世的個案毋須處理遺產稅。早於此日離世的個案，聯權共有物業仍可能涉及遺產稅，尚存者在出售前或須取得遺產稅的豁免或繳稅證明書。</li>
     </ul>
     <p class="note">小提示：生者取得權只影響這一個物業。離世者其他以個人名義持有的資產，例如個人銀行戶口和強積金，仍要按遺產承辦程序處理。</p>
-
-    <div class="cta">
-      <h3>契約放在哪裡？家人知道嗎？</h3>
-      <p>物業的轉讓契、按揭資料、律師行聯絡和保險，家人在需要時往往一時找不到。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s4"><span class="n">4</span>分權共有人離世：份額如何承繼</h2>
     <p>離世業主的份額屬於其遺產，須經遺產承辦程序，由遺囑執行人或遺產管理人處理，其他共有人並不會自動取得。</p>

@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">家人火化之後，家屬很快便要面對一個問題：骨灰放在哪裡？有人希望申請政府龕位，方便日後拜祭；也有人記得先人說過「撒咗佢就算」。不同選擇的手續、輪候時間和費用都不一樣，先了解清楚，可以減少在悲傷時倉卒決定。</p>
 
     <p><strong>簡單答案：</strong>在香港，骨灰主要有四個去處：<strong>食環署公眾骨灰龕位</strong>、持牌<strong>私營骨灰安置所</strong>、<strong>綠色殯葬</strong>（紀念花園撒灰或海上撒灰），以及<strong>在家中存放</strong>。公眾龕位自 2026 年 8 月 1 日起改為每月編配，申請後約於下一個月抽籤；紀念花園撒灰和食環署海上撒灰渡輪都免費，向香港或九龍墳場及火葬場辦事處申請即可，一般要準備「領取骨灰許可證」及先人身份證明文件副本。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>先人想放在哪裡，家人知道嗎？</h3>
+      <p>龕位、撒灰還是海葬，很多家庭到需要決定時才發現從未問過。<br>萬一手冊以一問一答的方式，帶你把身後意願、重要文件和聯絡人整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -162,12 +173,6 @@
     <h3>存放期、續期與加放骨灰</h3>
     <p>自 2019 年 4 月 26 日起，新編配的公眾龕位首次存放期為 20 年，期滿後可每 10 年續期一次，續期次數不設上限。標準龕位可存放兩副或以上骨灰，大龕位可存放四副或以上；日後加放的骨灰須屬首位安放者的近親，例如配偶、父母、祖父母、外祖父母、兄弟姊妹、配偶父母、媳婦、女婿及直系後代。</p>
     <p class="note">小提示：根據 2019 年實施時的收費，標準龕位首 20 年為 2,400 元、大龕位為 3,000 元，續期每 10 年分別為 1,200 元及 1,500 元。收費或會調整，申請前請以食環署最新公布為準。</p>
-
-    <div class="cta">
-      <h3>先人想放在哪裡，家人知道嗎？</h3>
-      <p>龕位、撒灰還是海葬，很多家庭到需要決定時才發現從未問過。<br>萬一手冊以一問一答的方式，帶你把身後意願、重要文件和聯絡人整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s3"><span class="n">3</span>紀念花園撒灰</h2>
     <p>在食環署紀念花園撒灰<strong>免費</strong>，可由家屬親手撒灰，也可由食環署職員代為進行，並可在花園內舉行簡單的追思儀式。</p>

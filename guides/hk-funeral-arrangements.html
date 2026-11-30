@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">家人在醫院離世後，家屬往往一下子要面對很多陌生的名詞：死因醫學證明書、火葬許可證、認領遺體、火化時段、殯儀館……不少人是第一次經歷，也不知道先做哪一步。這篇文章按次序整理一般自然死亡個案由醫院到出殯的流程，讓你心裏有個底，可以和殯儀商、家人好好商量。</p>
 
     <p><strong>簡單答案：</strong>在醫院自然離世的個案，一般流程是：醫院約於 <strong>3 個工作天內</strong>發出死因醫學證明書（表格 18）、火葬醫學證明書及認領遺體證明書；家屬憑這些文件在 <strong>14 日內</strong>辦理死亡登記，同時申請<strong>火葬許可證</strong>（或土葬准許證）；再向食環署預約火化時段（服務承諾為申請後 <strong>15 日內</strong>提供），然後預約到醫院殮房領取遺體，在殯儀館或醫院惜別室舉行儀式後出殯火化。整個過程一般需時約三星期至一個月。公立醫院殮房自 2026 年 1 月 1 日起收費，<strong>首 28 日免費</strong>。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>你希望怎樣的喪禮，家人知道嗎？</h3>
+      <p>宗教儀式、火化還是土葬、骨灰放在哪裡——很多家屬都是在殯儀館裏才第一次討論。<br>萬一手冊以一問一答的方式，帶你把身後意願、重要文件和聯絡人整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -171,12 +182,6 @@
     </table>
     <p>香港絕大部分家庭選擇火葬：立法會文件顯示，2023 年火化個案有 52,795 宗，約佔全年死亡人數 93%。如選擇土葬，須申請土葬准許證，並另行安排墳場。</p>
     <p class="note">小提示：銀行、保險公司和強積金受託人日後都會要求死亡證明書，可以考慮在登記時一次過申請多份副本。</p>
-
-    <div class="cta">
-      <h3>你希望怎樣的喪禮，家人知道嗎？</h3>
-      <p>宗教儀式、火化還是土葬、骨灰放在哪裡——很多家屬都是在殯儀館裏才第一次討論。<br>萬一手冊以一問一答的方式，帶你把身後意願、重要文件和聯絡人整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s4"><span class="n">4</span>第三步：選擇殯儀商及預約火化</h2>
     <p>大部分家庭會委託持牌殯儀商處理運送遺體、殯儀館禮堂、儀式及火化預約等事宜；選定殯儀商後，很多手續可由對方代辦。</p>

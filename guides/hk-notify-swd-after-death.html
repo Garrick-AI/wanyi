@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">不少長輩每月都會收到社會福利署的「生果金」、「長生津」或綜援。長輩離世後，家人忙於登記死亡、辦理喪事，很容易忘記社署那一邊還有手續要做；也有人以為政府部門之間會自動互通。本文整理離世後要怎樣通知社署、戶口內的津貼怎樣處理，以及綜援家庭可申請的殮葬費津貼。</p>
 
     <p><strong>簡單而言：</strong>要通知。社署的指引要求受助人的監護人／受委人或親友在受助人離世時，<strong>立即</strong>向負責該個案的<strong>社會保障辦事處</strong>申報，可直接聯絡辦事處，亦可以傳真、電郵或郵寄書面申報，附上死亡證明書及身份證副本。離世後如仍有津貼或援助金存入戶口，屬多付款項，<strong>須退還社署</strong>。如死者是綜援受助人，負責殮葬的家人或親友可向社署申請<strong>殮葬費津貼，最高 17,870 元</strong>，並應盡早提出（指引就特別津貼設有六個月的申請期限）。查詢熱線：2343 2255。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>家人知道你領哪些津貼、用哪個戶口嗎？</h3>
+      <p>社署個案、銀行戶口、保單和強積金，往往只有本人最清楚。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -161,12 +172,6 @@
     <p>答案是不要動用，並向社署申報及按指示退還。社署的綜援指引列明「任何多領的援助金均須退還本署」，社會保障津貼單張亦列明受惠人多領津貼（例如離港超過准許期限）須退還社署；指引亦指出，蓄意不申報可能令援助減少的轉變屬違法。</p>
     <p>由於津貼存入的是死者個人名義的戶口，在取得適當授權前，家人不應自行從戶口提款。如何從死者戶口處理款項，可參考<a href="hk-bank-account-after-death.html">銀行戶口處理</a>及<a href="hk-small-estate-confirmation-notice.html">小額遺產確認通知書</a>兩篇文章。</p>
     <p class="note">小提示：越早申報，多付的月份越少，日後要處理的退款也越簡單。若無法確定最後一筆款項屬哪個月份，可直接向社會保障辦事處查詢。</p>
-
-    <div class="cta">
-      <h3>家人知道你領哪些津貼、用哪個戶口嗎？</h3>
-      <p>社署個案、銀行戶口、保單和強積金，往往只有本人最清楚。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s4"><span class="n">4</span>綜援殮葬費津貼</h2>
     <p>綜援受助人離世，負責殮葬的人可向社署申請殮葬費津貼，按社署 2026 年 10 月版綜援指引，最高金額為 <strong>17,870 元</strong>。</p>

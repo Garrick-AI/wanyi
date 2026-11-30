@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">家人離世後，稅務局的信件仍可能陸續寄到家中：報稅表、繳稅通知書，甚至退稅通知。不少家人會問：人已經走了，還要報稅嗎？誰來填？要用自己的錢交稅嗎？本文根據稅務局的指引，整理已故家人的稅務要怎樣處理。</p>
 
     <p><strong>簡單而言：</strong>要處理，但由<strong>遺囑執行人</strong>（或遺產管理人）以<strong>死者的遺產</strong>負責，家人無須自掏腰包。如死者生前有應課稅入息，執行人須在<strong>離世後一個月內以書面通知稅務局</strong>，並附上死亡證明書副本；其後要替死者申報由該課稅年度 <strong>4 月 1 日至離世當日</strong>的入息。多繳的稅款會退回，但屬遺產一部分，須出示<strong>遺囑認證書或遺產管理書</strong>才可領取。稅務局查詢熱線：187 8022。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>家人知道你的稅務檔案號碼、僱主和物業資料嗎？</h3>
+      <p>報稅資料、出租物業、生意登記，往往只有本人最清楚。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -167,12 +178,6 @@
       <tr><td>合夥生意</td><td>生意不會因一名合夥人離世而停止，由首合夥人以利得稅報稅表（BIR52）申報；合夥人變更須在一個月內通知商業登記署。</td></tr>
     </table>
     <p>稅務局特別提醒，執行人不可在死者的報稅表上申報自己的入息、申索自己的免稅額，也不可把死者的虧損當作自己的虧損抵銷。</p>
-
-    <div class="cta">
-      <h3>家人知道你的稅務檔案號碼、僱主和物業資料嗎？</h3>
-      <p>報稅資料、出租物業、生意登記，往往只有本人最清楚。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s4"><span class="n">4</span>出租物業：離世那年會有兩份報稅表</h2>
     <p>如死者獨自擁有出租物業，在業權正式轉給受益人之前，執行人須繼續申報租金收入及繳付物業稅。離世所屬的課稅年度，稅務局一般會發出兩份物業稅報稅表：</p>

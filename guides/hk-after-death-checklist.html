@@ -67,8 +67,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -89,6 +93,13 @@
     <p class="meta">最後更新：2026年11月　·　閱讀時間約 6 分鐘</p>
 
     <p class="lead">家人離開的那幾天，悲傷之外，還有一連串手續要處理。很多人都是在最混亂的時候，才第一次知道要辦甚麼、去哪裡辦、要帶甚麼文件。這篇文章按時間順序，把香港的主要手續整理成一份清單，希望能讓你在難過的日子裡，少一點手足無措。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>最難的，往往是「不知道東西在哪裡」</h3>
+      <p>手續有清單可依，但銀行戶口在哪間、保單找哪位經紀、重要文件放在哪裡，只有你自己最清楚。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -148,12 +159,6 @@
       <tr><td>遺產只有銀行存款及／或強積金，總值不超過港幣 15 萬元</td><td>遺產承辦處公眾申請組一般可協助以簡易方式處理（申請人須年滿 21 歲）</td></tr>
     </table>
     <p>另外，<strong>香港已於 2006 年取消遺產稅</strong>。如果涉及物業、海外資產，或者家人之間有爭議，建議委託律師處理。</p>
-
-    <div class="cta">
-      <h3>最難的，往往是「不知道東西在哪裡」</h3>
-      <p>手續有清單可依，但銀行戶口在哪間、保單找哪位經紀、重要文件放在哪裡，只有你自己最清楚。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s6"><span class="n">?</span>常見問題</h2>
     <h3>死亡登記一定要親身去嗎？</h3>

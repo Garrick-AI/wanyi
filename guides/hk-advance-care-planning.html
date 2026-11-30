@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">「如果有一天我病到不能說話，你們會怎樣替我決定？」這句話很難說出口，但不說，家人往往要在病床邊、在最慌亂的時候猜測。預設照顧計劃，就是讓我們趁清醒時，把這些想法慢慢說清楚。</p>
 
     <p><strong>簡單答案：</strong>預設照顧計劃（Advance Care Planning，簡稱 ACP）是病人、家人與醫護團隊之間的溝通過程，按病情、治療利弊及病人的價值觀，預先規劃晚期的醫療和個人照顧。它不須付費、不一定要簽署文件，一般在公立醫院的紓緩治療、腫瘤科或老人科由醫生帶領進行；若想具法律效力地拒絕某些維持生命治療，則需另外訂立<a href="hk-advance-medical-directive.html">預設醫療指示</a>。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>談過的意願，寫下來才不會被遺忘</h3>
+      <p>傾談完，家人未必記得每一個細節。<br>萬一手冊以一問一答的方式，帶你把醫療意願、重要文件的位置和聯絡人整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -181,12 +192,6 @@
       <tr><td style="white-space:nowrap">身後安排</td><td>喪禮儀式、殯葬方式、<a href="hk-organ-donation-register.html">器官捐贈</a>等。</td></tr>
     </table>
     <p class="note">小提示：可以考慮的維持生命治療包括心肺復甦術、人工輔助呼吸、人工營養及流體餵養、輸血、抗生素、化療及透析等。不明白的地方，應直接請醫生解釋。</p>
-
-    <div class="cta">
-      <h3>談過的意願，寫下來才不會被遺忘</h3>
-      <p>傾談完，家人未必記得每一個細節。<br>萬一手冊以一問一答的方式，帶你把醫療意願、重要文件的位置和聯絡人整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s5"><span class="n">5</span>家人可以代為決定嗎</h2>
     <p>不可以單獨決定。病人如已失去精神能力，又沒有有效的預設醫療指示，醫護團隊會<strong>與家人一同商討</strong>，以病人的<strong>最佳利益</strong>為原則作出決定。</p>

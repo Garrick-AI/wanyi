@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">長輩離世後，有時只留下一個戶口、幾萬元存款。家人往往以為也要像處理大額遺產一樣，向高等法院申請「承辦紙」，又要宣誓、又要等候。其實，對於金額細小而且只有款項的遺產，政府設有一個較簡單的途徑。本文整理申請資格、所需文件和步驟，讓你判斷是否適用。</p>
 
     <p><strong>簡單而言：</strong>如死者在 2006 年 2 月 11 日或之後離世，在香港的財產<strong>全部是款項、總額不超過港幣 5 萬元</strong>，而且沒有強積金、保險、股票、物業等其他財產，也沒有任何債項，執行人或有優先權的家人可向<strong>民政事務總署遺產受益人支援組</strong>（灣仔軒尼詩道 130 號修頓中心 3 樓）申請「確認通知書」。申請免費，主要表格為 HAEU5、HAEU5-A 及 HAEU5-S，一般在 12 個工作天內發出，之後憑通知書向銀行提取存款；但銀行有權酌情決定是否接受。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>家人知道你有哪些戶口嗎？</h3>
+      <p>遺產是否「全部是款項」，關鍵在於家人能否找齊每一個戶口、保單和強積金帳戶。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -176,12 +187,6 @@
       <li>死者所有銀行戶口的存摺、結單或定期存款收據，須顯示離世當日的結餘，以及離世前三個月的紀錄。</li>
     </ul>
     <p class="note">小提示：民政事務總署表示，活頁形式的誓章除非每一頁都由宣誓人及監誓律師或監誓員簽署，否則不獲接受；表格亦不接受傳真遞交，一般須親身交到遺產受益人支援組。</p>
-
-    <div class="cta">
-      <h3>家人知道你有哪些戶口嗎？</h3>
-      <p>遺產是否「全部是款項」，關鍵在於家人能否找齊每一個戶口、保單和強積金帳戶。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s4"><span class="n">4</span>申請步驟與時間</h2>
     <p>整個程序大致分四步，文件妥當的話約 12 個工作天內發出通知書，而且不收費用。</p>

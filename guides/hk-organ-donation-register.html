@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">很多人心裏早已決定「走了之後，有用的就捐出去」，卻從沒有正式登記，也沒有告訴家人。到真正需要決定的一刻，家人可能在醫院走廊上，既悲傷又不知道你的心意。把意願登記好、說清楚，是留給家人的一份體貼。</p>
 
     <p><strong>簡單答案：</strong>在香港可以在衞生署的<strong>中央器官捐贈登記名冊</strong>網站（www.codr.gov.hk）網上登記，用「智方便」可自動填表，也可以郵寄、傳真或親身遞交表格。登記只是表達意願，日後可隨時更改或撤回；不過離世時醫院仍會<strong>徵求家人同意</strong>，家人反對便不會捐贈，所以登記後一定要讓家人知道。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>你的心意，家人知道嗎？</h3>
+      <p>器官捐贈、醫療意願、重要文件放在哪裡——這些都是家人在最慌亂時最需要知道的事。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -173,12 +184,6 @@
       <li>大多數人即使有慢性病，離世後仍有機會捐出器官或組織；患大部分癌症的人，器官未必適合移植，但仍可能捐出眼角膜。最終由移植團隊逐一評估。</li>
       <li>捐贈者家屬不能指定受贈人。如本地配對不成功，捐出的器官可經與內地建立的跨境互助機制作第二層分配，但同樣須家人同意。</li>
     </ul>
-
-    <div class="cta">
-      <h3>你的心意，家人知道嗎？</h3>
-      <p>器官捐贈、醫療意願、重要文件放在哪裡——這些都是家人在最慌亂時最需要知道的事。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s4"><span class="n">4</span>家人同意為何仍然重要</h2>
     <p>因為香港採用「<strong>自願捐贈</strong>」（opt-in）制度，登記本身沒有法律約束力，最終仍要家人點頭。</p>

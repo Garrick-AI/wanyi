@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -123,6 +127,13 @@
     <p class="meta">最後更新：2026年11月　·　閱讀時間約 6 分鐘</p>
 
     <p class="lead">家人離開後，很多人第一個實際的擔心是：「銀行戶口會不會被凍結？殯葬費從哪裡來？」其實，銀行對<strong>個人戶口</strong>和<strong>聯名戶口</strong>的處理方式很不同。本文按次序整理通知銀行、戶口凍結、聯名戶口、殯葬費支付和保管箱等手續，讓你心中有個底，不必在慌忙之中四處打聽。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>家人知道你在哪些銀行有戶口嗎？</h3>
+      <p>萬一的時候，最花時間的往往是找齊每個戶口、每份保單和強積金。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本留給家人的手冊，所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -168,12 +179,6 @@
     </ul>
     <p>凍結是為了保障遺產，確保款項最終交到有權處理的人手上。即使你是配偶或子女，在取得遺產承辦書之前，一般都不能提取死者個人戶口的款項。</p>
     <p class="note">小提示：如家中租金、保費或按揭是從死者戶口自動扣款，請盡快檢查並改由其他戶口支付。按揭方面，滙豐表示可在取得承辦書前，由願意供款的第三者透過律師擬備的承諾書暫時繼續供款。</p>
-
-    <div class="cta">
-      <h3>家人知道你在哪些銀行有戶口嗎？</h3>
-      <p>萬一的時候，最花時間的往往是找齊每個戶口、每份保單和強積金。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本留給家人的手冊，所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s4"><span class="n">4</span>聯名戶口：尚存者繼續持有</h2>
     <p>聯名的儲蓄或往來戶口，處理方式不同。以滙豐為例，銀行核實死亡證明後，會<strong>從戶口中刪除死者的姓名</strong>，戶口改由尚存的持有人繼續持有，戶口號碼不變，聯名戶口上的常設指示亦會照常執行。如尚存持有人多於一位，所有尚存者要一同到分行簽署新的授權書。</p>

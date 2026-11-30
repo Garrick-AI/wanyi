@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">為人父母，最不願意想、卻最放不下的問題是：如果我們兩個都不在了，孩子由誰照顧？在香港，這件事可以預先用文字安排好，不必留給法院或社會福利署在倉促之間決定。</p>
 
     <p><strong>簡單答案：</strong>父母可以根據《未成年人監護條例》（第 13 章），在按《遺囑條例》訂立的平安紙內，或用勞工及福利局的標準表格，為未滿 18 歲的子女委任監護人。書面文書須註明日期、由父母簽署，並有兩名見證人；被委任人亦要接受委任才有效。委任一般在父母離世後生效，但如孩子仍有尚存的父或母，監護人通常要向法院申請才可參與照顧。如想把監護人和遺產安排一併處理，可考慮請律師草擬遺囑。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>監護人知道要照顧誰，也要知道從何入手</h3>
+      <p>孩子的學校、醫生、疫苗紀錄、保險和銀行資料，監護人一時之間未必找得到。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -167,12 +178,6 @@
     <p>換句話說，監護人<strong>不能取代尚存父母的權利</strong>。對大部分家庭而言，委任監護人主要是為「父母兩人都不在」的情況作準備。監護事宜一般由<strong>區域法院</strong>處理；如共同監護人意見不合，任何一方都可向法院申請指示，法院以孩子的最佳利益為首要考慮（第 9 條）。</p>
     <p>如果孩子既沒有父母，也沒有獲委任的監護人，而又需要照顧或保護，少年法庭可根據《保護兒童及少年條例》（第 213 章）第 34 條，委任社會福利署署長為孩子的法定監護人，或把孩子交由願意照顧的親友或機構照顧。預先委任，正是為了讓孩子由你信任的人照顧。</p>
     <p class="note">小提示：以上委任針對父母<strong>離世</strong>的情況。社區法網指出，香港目前沒有法定機制讓在生父母委任第三者做臨時監護人（例如父母同時入院或被隔離）；部分家庭會另立臨時監護契據，表明意願。</p>
-
-    <div class="cta">
-      <h3>監護人知道要照顧誰，也要知道從何入手</h3>
-      <p>孩子的學校、醫生、疫苗紀錄、保險和銀行資料，監護人一時之間未必找得到。<br>萬一手冊以一問一答的方式，帶你把這些資料整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s4"><span class="n">4</span>監護人有甚麼權利，何時結束</h2>
     <p>監護人取得孩子的監護權後，便享有父母對孩子的權利及權能，可以為孩子的居住、教育和醫療等事情作決定。</p>

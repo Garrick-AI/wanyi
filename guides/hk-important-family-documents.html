@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">家人離世後，最令人手足無措的往往不是手續本身，而是「平安紙放了在哪裡？」「爸爸有幾份保單？」「樓契是不是在銀行？」。趁大家都安好，花一個下午把文件整理好，就是留給家人最實際的體貼。</p>
 
     <p><strong>簡單答案：</strong>香港家庭最少要整理六類文件：身分及關係證明、遺囑與授權文件、醫療意願、銀行及投資、保險與強積金、物業。正本應集中放在家中一個防火、防水、家人知道的地方，或交由律師保管；不要把唯一的遺囑正本放在只有自己一人租用的銀行保管箱。最後，要讓遺囑執行人和最少一位家人知道清單和文件的位置。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>一問一答，把清單整理好</h3>
+      <p>不知從何入手？萬一手冊以問答方式，帶你逐項寫下文件位置、戶口、保單和聯絡人，最後整理成一本留給家人的手冊。所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -170,12 +181,6 @@
       <li><strong>預設醫療指示</strong>：紙本可在註冊醫生協助下存入醫健通，讓獲授權的醫療機構查閱；不作心肺復蘇命令只有紙本，應放在家中當眼、易取的位置。</li>
       <li><strong>副本與清單分開放</strong>：可以把清單和重要文件的副本交給執行人或主要家人，正本則留在原處。</li>
     </ul>
-
-    <div class="cta">
-      <h3>一問一答，把清單整理好</h3>
-      <p>不知從何入手？萬一手冊以問答方式，帶你逐項寫下文件位置、戶口、保單和聯絡人，最後整理成一本留給家人的手冊。所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s4"><span class="n">4</span>銀行保管箱：離世後不是說開就開</h2>
     <p>如果保管箱只由離世者一人租用，家人不能自行開箱，要先向<strong>民政事務總署</strong>申請「銀行保管箱檢查證明書」。</p>

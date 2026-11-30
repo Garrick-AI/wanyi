@@ -101,8 +101,12 @@
   th:first-child{border-radius:10px 0 0 10px} th:last-child{border-radius:0 10px 10px 0}
   td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
   .note{background:var(--sage-soft);border-radius:16px;padding:14px 18px;font-size:15.5px}
-  .cta{background:var(--card);border:1.5px solid var(--accent);border-radius:22px;padding:22px;margin:34px 0;text-align:center}
-  .cta h3{margin-top:0;font-family:"Noto Serif TC",serif;font-size:20px}
+  .cta{background:linear-gradient(160deg,var(--peach),#FBEBDD 60%,var(--card));border:2px solid var(--accent);border-radius:22px;padding:26px 22px 24px;margin:26px 0 30px;text-align:center;box-shadow:0 10px 28px rgba(194,106,74,.16)}
+  .cta .tag{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:4px 14px;font-size:13.5px;letter-spacing:.12em;margin-bottom:10px}
+  .cta h3{margin:4px 0 8px;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--accent-dark);line-height:1.45}
+  .cta p{margin:8px 0 14px}
+  .cta .btn{font-size:17px;padding:14px 30px}
+  @media(max-width:520px){.cta .btn{display:block}}
   .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;padding:13px 26px;font-weight:500;margin-top:6px;box-shadow:0 6px 16px rgba(194,106,74,.25)}
   .sources{font-size:14.5px;color:#5b5046}
   .sources a{color:var(--accent-dark);word-break:break-all}
@@ -125,6 +129,13 @@
     <p class="lead">聽到醫生說爸爸或媽媽患上認知障礙症（俗稱腦退化症），家人往往先擔心照顧和治療。不過，在確診初期還有一件同樣重要、卻有時間限制的事：趁家人仍然清醒、能夠自己作決定，把財務和法律安排好。這篇文章整理香港家庭在這段時間可以做的準備，以及錯過時機後要走的法律程序。</p>
 
     <p><strong>簡單答案：</strong>確診初期最重要是趁當事人<strong>仍然精神上有能力行事</strong>，盡快處理四件事：簽立<strong>持久授權書</strong>（須在一名註冊醫生及一名香港律師面前簽署，兩者相隔不可超過 28 日），讓信任的家人日後管理財產；訂立或更新<strong>遺囑（平安紙）</strong>，並最好由醫生在簽署前確認其心智能力；以<strong>預設醫療指示</strong>及預設照顧計劃表達醫療意願；以及把銀行、保險、物業等資料整理好。如果當事人已失去能力，家人便要向法庭申請<strong>產業受託監管人</strong>管理財產，或向監護委員會申請<strong>監護令</strong>，程序較慢亦較複雜。</p>
+
+    <div class="cta">
+      <span class="tag">萬一手冊</span>
+      <h3>趁仍然記得，把重要資料寫下來</h3>
+      <p>銀行戶口、保險、物業、醫生、想要的照顧方式——這些資料，當事人自己最清楚。<br>萬一手冊以一問一答的方式，陪你和家人把這些資料慢慢整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
+      <a class="btn" href="../">免費試用第一部分</a>
+    </div>
 
     <div class="card toc">
       <strong>本文內容</strong>
@@ -171,12 +182,6 @@
       <li>如已有舊遺囑，可趁此時檢視執行人、受益人是否仍然合適。</li>
     </ul>
     <p>如當事人已失去立遺囑的能力，產業受託監管人可向法庭申請代為簽立「法定遺囑」，但須由法庭按嚴格原則決定是否批准，過程遠比自己立遺囑複雜。一般立遺囑的要求可參閱<a href="hk-how-to-make-a-will.html">香港點樣立平安紙</a>。</p>
-
-    <div class="cta">
-      <h3>趁仍然記得，把重要資料寫下來</h3>
-      <p>銀行戶口、保險、物業、醫生、想要的照顧方式——這些資料，當事人自己最清楚。<br>萬一手冊以一問一答的方式，陪你和家人把這些資料慢慢整理成一本手冊，留給最重要的人。所有資料只保存在你自己的裝置。</p>
-      <a class="btn" href="../">免費試用第一部分</a>
-    </div>
 
     <h2 id="s4"><span class="n">4</span>醫療及照顧意願</h2>
     <p>持久授權書不處理醫療決定，所以當事人對晚期治療和照顧的意願，應另外以預設醫療指示及預設照顧計劃記錄下來。</p>
