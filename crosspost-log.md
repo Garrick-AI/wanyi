@@ -31,6 +31,7 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-important-family-documents.html | done (pin-family-documents.png) | done medium.com/p/d5b2a386837c | done /a/x95ufkbw920h |
 | hk-funeral-arrangements.html | done (pin-funeral.png) | done medium.com/p/c4a03ebf9438 | done /a/c6bojwrafiku |
 | hk-hospital-admission-info.html | done (pin-hospital-admission.png) | done medium.com/p/a264488041a4 | pending |
+| hk-dementia-early-legal-financial-planning.html | pending | pending | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
