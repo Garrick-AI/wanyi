@@ -30,8 +30,8 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-advance-care-planning.html | done (pin-advance-care-planning.png) | done medium.com/p/a684435840fc | done /a/hhymszjv5txk |
 | hk-important-family-documents.html | done (pin-family-documents.png) | done medium.com/p/d5b2a386837c | done /a/x95ufkbw920h |
 | hk-funeral-arrangements.html | done (pin-funeral.png) | done medium.com/p/c4a03ebf9438 | done /a/c6bojwrafiku |
-| hk-hospital-admission-info.html | done (pin-hospital-admission.png) | done medium.com/p/a264488041a4 | pending |
-| hk-dementia-early-legal-financial-planning.html | pending | pending | pending |
+| hk-hospital-admission-info.html | done (pin-hospital-admission.png) | done medium.com/p/a264488041a4 | done /a/6k5zx4uf00yo |
+| hk-dementia-early-legal-financial-planning.html | done (pin-dementia.png) | done medium.com/p/935536ca3d82 | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
