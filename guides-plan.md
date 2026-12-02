@@ -32,5 +32,5 @@
 - [x] 家人入院時要準備甚麼資料：緊急聯絡與病歷 — hk-hospital-admission-info.html
 - [x] 認知障礙症初期：家人可以做的財務及法律準備 — hk-dementia-early-legal-financial-planning.html
 - [x] 遺囑執行人的責任：被委任後要做甚麼 — hk-executor-duties.html
-- [ ] 職業退休計劃（ORSO）與強積金：受益人安排的分別
+- [x] 職業退休計劃（ORSO）與強積金：受益人安排的分別 — hk-orso-vs-mpf-beneficiary.html
 - [ ] 公務員或資助機構長俸：家屬撫恤金申請
