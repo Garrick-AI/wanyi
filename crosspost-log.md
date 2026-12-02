@@ -32,8 +32,8 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-funeral-arrangements.html | done (pin-funeral.png) | done medium.com/p/c4a03ebf9438 | done /a/c6bojwrafiku |
 | hk-hospital-admission-info.html | done (pin-hospital-admission.png) | done medium.com/p/a264488041a4 | done /a/6k5zx4uf00yo |
 | hk-dementia-early-legal-financial-planning.html | done (pin-dementia.png) | done medium.com/p/935536ca3d82 | done /a/kiqzj5ahmwsg |
-| hk-executor-duties.html | done (pin-executor.png) | done medium.com/p/ca7db4c5bffe | pending |
-| hk-orso-vs-mpf-beneficiary.html | pending | pending | pending |
+| hk-executor-duties.html | done (pin-executor.png) | done medium.com/p/ca7db4c5bffe | done /a/0mst7e0rgquz |
+| hk-orso-vs-mpf-beneficiary.html | done (pin-orso.png) | done medium.com/p/77b33d1a541f | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
