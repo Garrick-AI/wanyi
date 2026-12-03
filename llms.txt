@@ -17,6 +17,7 @@
 - [預設醫療指示點樣做？香港新例下的訂立與撤銷](https://garrick-ai.github.io/wanyi/guides/hk-advance-medical-directive.html): 《維持生命治療的預作決定條例》已於 2026 年 7 月 31 日生效。預設醫療指示是甚麼、誰可以訂立、要找哪兩位見證人、適用於甚麼情況、如何撤銷及存入醫健通？附醫務衞生局官方來源。
 - [香港家人離世後要做甚麼？首 30 日手續清單](https://garrick-ai.github.io/wanyi/guides/hk-after-death-checklist.html): 家人在香港離世後，死亡登記、喪禮、通知銀行保險及強積金、申請遺產承辦要按甚麼次序處理？本文按時間順序整理首 30 日的手續、所需文件及費用，並附官方資料來源。
 - [家人離世後，銀行聯名戶口與個人戶口點處理？](https://garrick-ai.github.io/wanyi/guides/hk-bank-account-after-death.html): 家人過身，銀行戶口會被凍結嗎？聯名戶口可否繼續用？整理通知銀行要帶的文件、個人戶口凍結與自動轉賬、聯名戶口轉由尚存者持有、向民政事務總署申請殯葬費（最高 2 萬元）、保管箱開箱及 5 萬元以下確認通知書。附政府及銀行來源。
+- [公務員長俸：家人離世後，死亡恩恤金與撫恤金怎樣處理](https://garrick-ai.github.io/wanyi/guides/hk-civil-service-pension-after-death.html): 退休公務員過身，長俸會停嗎？家屬要通知庫務署、填死亡通知書；死亡恩恤金點計、G.F. 594A 提名配偶；孤寡撫恤金及尚存配偶及子女撫恤金計劃；津校公積金點處理。附庫務署及公務員事務局來源。
 - [骨灰安置與綠色殯葬：食環署申請方法](https://garrick-ai.github.io/wanyi/guides/hk-columbarium-niche-and-green-burial.html): 家人火化後骨灰點處理？一文看清香港食環署公眾骨灰龕位每月編配（2026 年 8 月起）、申請方法與龕位可放幾多副骨灰，以及免費紀念花園撒灰、海上撒灰渡輪、綠色殯葬中央登記冊及在家存放骨灰的規定。
 - [死因裁判程序：甚麼情況要報告死因裁判官？](https://garrick-ai.github.io/wanyi/guides/hk-coroner-reportable-death.html): 家人離世後被轉介死因裁判官怎麼辦？本文整理香港 20 類須報告死亡、在家離世要否報警、免驗屍申請、死因研訊、遺體領回及死亡登記要等多久，並附官方來源。
 - [家人離世後的信用卡及債務：家人要還嗎？](https://garrick-ai.github.io/wanyi/guides/hk-deceased-credit-card-debt.html): 香港家人離世後欠信用卡、私人貸款，子女要還嗎？整理遺產先還債的原則、附屬卡及擔保人責任、《受託人條例》第29條兩個月通知債權人、遺產不足時的還款次序，以及收數公司不應向家人追債的守則。
