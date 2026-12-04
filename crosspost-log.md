@@ -35,6 +35,7 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-executor-duties.html | done (pin-executor.png) | done medium.com/p/ca7db4c5bffe | done /a/0mst7e0rgquz |
 | hk-orso-vs-mpf-beneficiary.html | done (pin-orso.png) | done medium.com/p/77b33d1a541f | done /a/ypt974yb1bxl |
 | hk-civil-service-pension-after-death.html | done (pin-civil-service-pension.png) | done medium.com/p/cc09b333e2b3 | pending |
+| hk-public-housing-tenancy-after-death.html | pending | pending | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
