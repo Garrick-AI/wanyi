@@ -35,3 +35,4 @@
 - [x] 職業退休計劃（ORSO）與強積金：受益人安排的分別 — hk-orso-vs-mpf-beneficiary.html
 - [x] 公務員或資助機構長俸：家屬撫恤金申請 — hk-civil-service-pension-after-death.html
 - [x] 公屋戶主離世：家人承租與轉換戶主 — hk-public-housing-tenancy-after-death.html
+- [x] 申請資助安老院舍：統一評估、中央輪候冊與院舍券 — hk-subsidised-elderly-home-application.html
