@@ -16,3 +16,4 @@
 | 2026-12-02 | 0（2 存疑） | — | 0 | 0 | 0 | 5（30 日；冇新增） | 0 | 昨日至今 6 次瀏覽：台灣 macOS 2（轉貼，executor + orso 新文章）；另外 4 次全部入 hk-after-death-checklist，加拿大 3、美國 1（2 iOS 手機、2 Windows），冇 referrer，同昨日一樣嘅模式，似爬蟲；冇事件 |
 | 2026-12-03 | 0（1 存疑） | — | 0 | 0 | 0 | 5（30 日；冇新增） | 0 | 昨日至今 8 次瀏覽：台灣 macOS 2（轉貼，civil-service + orso）；另外 6 次全部入 hk-after-death-checklist，加拿大 5 + 1 未知（iOS 3、Linux、Windows），冇 referrer，同前兩日一樣嘅模式，似爬蟲；冇事件 |
 | 2026-12-04 | 0（3 存疑） | — | 0 | 0 | 0 | 7（30 日；+2，直接） | 0 | 昨日至今 5 次瀏覽：台灣 macOS 2（轉貼，public-housing + civil-service）；另外 3 次入 hk-after-death-checklist，加拿大 2（iOS 1），冇 referrer，同前幾日一樣嘅模式，似爬蟲；冇事件 |
+| 2026-12-05 | 0（3 存疑） | — | 0 | 0 | 0 | 7（30 日；冇新增） | 0 | 昨日至今 4 次瀏覽：台灣 macOS 1（轉貼，elderly-home 新文章）；另外 3 次（巴西、加拿大、日本；macOS 1、Windows 2）入 public-housing、credit-card-debt、after-death-checklist，冇 referrer、全部桌面尺寸，似爬蟲；冇事件 |
