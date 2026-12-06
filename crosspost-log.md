@@ -36,7 +36,8 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-orso-vs-mpf-beneficiary.html | done (pin-orso.png) | done medium.com/p/77b33d1a541f | done /a/ypt974yb1bxl |
 | hk-civil-service-pension-after-death.html | done (pin-civil-service-pension.png) | done medium.com/p/cc09b333e2b3 | done /a/59azwyeqj3j7 |
 | hk-public-housing-tenancy-after-death.html | done (pin-public-housing.png) | done medium.com/p/4f54ff4c3cbf | done /a/730ajvs49hni |
-| hk-subsidised-elderly-home-application.html | done (pin-elderly-home.png) | done medium.com/p/f9f6293e95cc | pending |
+| hk-subsidised-elderly-home-application.html | done (pin-elderly-home.png) | done medium.com/p/f9f6293e95cc | pending（2026-12-06 matters.town 本身 Cloudflare 1027 限流，開唔到） |
+| hk-vehicle-transfer-after-death.html | done (pin-vehicle.png) | done medium.com/p/169c03c14260 | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
