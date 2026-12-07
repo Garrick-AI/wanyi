@@ -41,6 +41,7 @@
 - [器官捐贈點樣登記？中央器官捐贈登記名冊一次看清](https://garrick-ai.github.io/wanyi/guides/hk-organ-donation-register.html): 香港器官捐贈點樣登記？可經衞生署中央器官捐贈登記名冊網上（包括「智方便」）、郵寄或傳真登記，並可隨時更改或撤回。但離世時仍須家人同意，家人反對便不會捐贈。附登記人數、可捐器官及官方來源。
 - [職業退休計劃（ORSO）與強積金：受益人安排有甚麼分別](https://garrick-ai.github.io/wanyi/guides/hk-orso-vs-mpf-beneficiary.html): 強積金可以指定受益人嗎？公司公積金（ORSO）又如何？整理香港兩者在成員離世時的分別：強積金屬遺產、要憑遺囑認證書或遺產管理書申索；ORSO 按計劃規則，可填表提名受益人；最低強積金利益及現在可做的檢查。附積金局來源。
 - [海外資產的遺產處理：香港人要注意甚麼](https://garrick-ai.github.io/wanyi/guides/hk-overseas-assets-estate.html): 家人離世後在英國、加拿大、澳洲或內地留有物業、銀行戶口或股票，香港遺囑認證書可以用嗎？不動產與動產適用的法律、住籍、海外重新蓋印、兩地遺囑、海外遺產稅及資料整理，附社區法網及稅務局來源。
+- [業主離世後：物業轉名、轉歸同意書與土地註冊手續](https://garrick-ai.github.io/wanyi/guides/hk-property-transfer-after-death.html): 香港業主過身後，物業點樣轉名畀家人？獨名業主要先取得遺囑認證書或遺產管理書並在土地註冊處註冊，再由遺產代理人以轉歸同意書（Assent）轉給受益人或出售；聯名（聯權共有）只需註冊死亡證。附印花稅加蓋（IRSD 20、50 元）、遺產稅已取消、配偶婚姻物業 12 個月及差餉繳納人更新。
 - [公屋戶主離世後：家人怎樣承租、轉換戶主](https://garrick-ai.github.io/wanyi/guides/hk-public-housing-tenancy-after-death.html): 公屋戶主離世，家人要搬走嗎？配偶可無條件承租；沒有配偶時，子女等成員要通過全面經濟審查及住宅物業審查。附通知屋邨辦事處、刪除戶籍表格 HD422、寬敞戶一年寬限及房協轉換戶主安排，資料來自房委會及房協。
 - [遺產 5 萬元以下：民政事務總署確認通知書申請方法](https://garrick-ai.github.io/wanyi/guides/hk-small-estate-confirmation-notice.html): 家人離世只留下幾萬元銀行存款，未必要向高等法院申請承辦紙。整理民政事務總署「確認通知書」的申請資格（全部是款項、不超過 5 萬元、沒有強積金及債務）、表格 HAEU5、所需文件、免費、12 個工作天，以及殯葬費提款與 15 萬元以下簡易管理。
 - [申請資助安老院舍：統一評估、中央輪候冊與院舍券](https://garrick-ai.github.io/wanyi/guides/hk-subsidised-elderly-home-application.html): 香港申請政府資助安老院舍（護理安老院、護養院）要經社工轉介做安老服務統一評估，再登記長期護理服務中央輪候冊。附 2026 年最新平均輪候時間、非活躍個案、院舍券共付額及大灣區院舍計劃，資料來自社會福利署。

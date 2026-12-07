@@ -37,3 +37,4 @@
 - [x] 公屋戶主離世：家人承租與轉換戶主 — hk-public-housing-tenancy-after-death.html
 - [x] 申請資助安老院舍：統一評估、中央輪候冊與院舍券 — hk-subsidised-elderly-home-application.html
 - [x] 車主離世後：私家車過戶、註銷登記與保險手續 — hk-vehicle-transfer-after-death.html
+- [x] 業主離世後：物業轉名、轉歸同意書與土地註冊手續 — hk-property-transfer-after-death.html
