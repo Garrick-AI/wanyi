@@ -14,6 +14,14 @@ from bs4 import BeautifulSoup, NavigableString
 SITE = 'https://garrick-ai.github.io/wanyi/'
 KEEP = {'a', 'strong', 'b', 'em', 'br'}
 
+def tag(href, src='matters'):
+    """Add ?utm_source=matters to links back to the site, so GoatCounter shows Matters as the referrer."""
+    if not href.startswith(SITE) or 'utm_source=' in href:
+        return href
+    base, _, frag = href.partition('#')
+    base += ('&' if '?' in base else '?') + 'utm_source=' + src
+    return base + ('#' + frag if frag else '')
+
 def inline(el):
     out = []
     for c in el.children:
@@ -25,7 +33,7 @@ def inline(el):
             href = c.get('href', '')
             if not href.startswith('http'):
                 href = SITE + 'guides/' + href if not href.startswith('../') else SITE + href[3:]
-            out.append(f'<a href="{href}">{inline(c)}</a>')
+            out.append(f'<a href="{tag(href)}">{inline(c)}</a>')
         elif c.name in ('strong', 'b'):
             out.append(f'<strong>{inline(c)}</strong>')
         else:
@@ -40,7 +48,7 @@ def convert(path):
     title = a.h1.get_text(strip=True)
     lead = a.find('p', class_='lead')
     summary = lead.get_text(strip=True) if lead else ''
-    parts = [f'<p>原文刊於萬一手冊網站：<a href="{url}">{url}</a></p>']
+    parts = [f'<p>原文刊於萬一手冊網站：<a href="{tag(url)}">{url}</a></p>']
     warnings = []
     for el in a.find_all(recursive=False):
         cls = el.get('class') or []
@@ -88,7 +96,7 @@ def convert(path):
         elif el.name == 'div' and 'cta' in cls:
             h = el.find(['h3', 'h2'])
             p = el.find('p')
-            parts.append(f'<h3>{h.get_text(strip=True)}</h3><p>{inline(p)}</p><p>第一部分免費試用：<a href="{SITE}">{SITE}</a></p>')
+            parts.append(f'<h3>{h.get_text(strip=True)}</h3><p>{inline(p)}</p><p>第一部分免費試用：<a href="{tag(SITE)}">{SITE}</a></p>')
         elif el.name == 'div' and 'sources' in cls:
             parts.append('<h3>資料來源</h3><ul>' + ''.join(f'<li>{inline(li)}</li>' for li in el.find_all('li')) + '</ul>')
         elif el.name == 'div':
