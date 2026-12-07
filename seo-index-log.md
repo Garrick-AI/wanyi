@@ -1,0 +1,42 @@
+# Google 索引要求紀錄
+
+Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-07：發現 Google 只索引咗 4 頁；sitemap 喺 2026-11-06 提交後一直「無法擷取」，同日重新提交 sitemap.xml。
+
+| 頁面 | 狀態 |
+|---|---|
+| hk-advance-care-planning.html | pending |
+| hk-advance-medical-directive.html | requested 2026-12-07 |
+| hk-after-death-checklist.html | indexed（已喺 Google） |
+| hk-bank-account-after-death.html | requested 2026-12-07 |
+| hk-civil-service-pension-after-death.html | pending |
+| hk-columbarium-niche-and-green-burial.html | pending |
+| hk-coroner-reportable-death.html | pending |
+| hk-deceased-credit-card-debt.html | pending |
+| hk-dementia-early-legal-financial-planning.html | pending |
+| hk-digital-legacy.html | pending |
+| hk-enduring-power-of-attorney.html | indexed（已喺 Google） |
+| hk-executor-duties.html | pending |
+| hk-funeral-arrangements.html | requested 2026-12-07 |
+| hk-grant-of-probate.html | requested 2026-12-07 |
+| hk-guardian-for-children-in-will.html | pending |
+| hk-guardianship-board-order.html | pending |
+| hk-hospital-admission-info.html | pending |
+| hk-how-to-make-a-will.html | requested 2026-12-07 |
+| hk-important-family-documents.html | pending |
+| hk-intestacy-distribution.html | requested 2026-12-07 |
+| hk-joint-tenancy-vs-tenancy-in-common.html | pending |
+| hk-letters-of-administration.html | requested 2026-12-07 |
+| hk-life-insurance-death-claim.html | requested 2026-12-07 |
+| hk-mpf-after-death.html | indexed（已喺 Google） |
+| hk-notify-swd-after-death.html | pending |
+| hk-organ-donation-register.html | pending |
+| hk-orso-vs-mpf-beneficiary.html | pending |
+| hk-overseas-assets-estate.html | pending |
+| hk-property-transfer-after-death.html | requested 2026-12-07 |
+| hk-public-housing-tenancy-after-death.html | pending |
+| hk-small-estate-confirmation-notice.html | pending |
+| hk-subsidised-elderly-home-application.html | requested 2026-12-07 |
+| hk-tax-after-death.html | pending |
+| hk-vehicle-transfer-after-death.html | pending |
+| index.html | requested 2026-12-07 |
