@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-08：要求咗 hk-epa-witness 一個之後就「超過配額」（尋日用咗 12 個），其餘聽日再做。
 2026-12-07：發現 Google 只索引咗 4 頁；sitemap 喺 2026-11-06 提交後一直「無法擷取」，同日重新提交 sitemap.xml。
 
 | 頁面 | 狀態 |
@@ -14,6 +15,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-coroner-reportable-death.html | pending |
 | hk-deceased-credit-card-debt.html | pending |
 | hk-dementia-early-legal-financial-planning.html | pending |
+| hk-epa-witness-doctor-solicitor.html | requested 2026-12-08 |
 | hk-digital-legacy.html | pending |
 | hk-enduring-power-of-attorney.html | indexed（已喺 Google） |
 | hk-executor-duties.html | pending |
