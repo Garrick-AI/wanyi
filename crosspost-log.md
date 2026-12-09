@@ -38,8 +38,9 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-public-housing-tenancy-after-death.html | done (pin-public-housing.png) | done medium.com/p/4f54ff4c3cbf | done /a/730ajvs49hni |
 | hk-subsidised-elderly-home-application.html | done (pin-elderly-home.png) | done medium.com/p/f9f6293e95cc | done /a/x1x6mzxn04hu |
 | hk-vehicle-transfer-after-death.html | done (pin-vehicle.png) | done medium.com/p/169c03c14260 | done /a/r9czxkykbnnc |
-| hk-property-transfer-after-death.html | done (pin-property.png) | done medium.com/p/695180655344 | pending |
+| hk-property-transfer-after-death.html | done (pin-property.png) | done medium.com/p/695180655344 | done /a/04ea1ma4fj6q |
 | hk-epa-witness-doctor-solicitor.html | done (pin-epa-witness.png) | done medium.com/p/b3d1ff11ec1a | pending |
+| hk-will-epa-amd-which-first.html | done (pin-will-epa-amd.png) | done medium.com/p/43665030a4e3 | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
