@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-10：要求咗 8 個（新文章 poa-dementia + 7 個舊 pending），冇撞配額；概述頁顯示 15 頁已編入索引、1 頁未編入（12-07 時只有 4 頁）。
 2026-12-09：要求咗 8 個（新文章 will-epa-amd + 7 個舊 pending），冇撞配額。
 2026-12-08：要求咗 hk-epa-witness 一個之後就「超過配額」（尋日用咗 12 個），其餘聽日再做。
 2026-12-07：發現 Google 只索引咗 4 頁；sitemap 喺 2026-11-06 提交後一直「無法擷取」，同日重新提交 sitemap.xml。
@@ -19,20 +20,20 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-epa-witness-doctor-solicitor.html | requested 2026-12-08 |
 | hk-digital-legacy.html | requested 2026-12-09 |
 | hk-enduring-power-of-attorney.html | indexed（已喺 Google） |
-| hk-executor-duties.html | pending |
+| hk-executor-duties.html | requested 2026-12-10 |
 | hk-funeral-arrangements.html | requested 2026-12-07 |
 | hk-grant-of-probate.html | requested 2026-12-07 |
-| hk-guardian-for-children-in-will.html | pending |
-| hk-guardianship-board-order.html | pending |
-| hk-hospital-admission-info.html | pending |
+| hk-guardian-for-children-in-will.html | requested 2026-12-10 |
+| hk-guardianship-board-order.html | requested 2026-12-10 |
+| hk-hospital-admission-info.html | requested 2026-12-10 |
 | hk-how-to-make-a-will.html | requested 2026-12-07 |
-| hk-important-family-documents.html | pending |
+| hk-important-family-documents.html | requested 2026-12-10 |
 | hk-intestacy-distribution.html | requested 2026-12-07 |
-| hk-joint-tenancy-vs-tenancy-in-common.html | pending |
+| hk-joint-tenancy-vs-tenancy-in-common.html | requested 2026-12-10 |
 | hk-letters-of-administration.html | requested 2026-12-07 |
 | hk-life-insurance-death-claim.html | requested 2026-12-07 |
 | hk-mpf-after-death.html | indexed（已喺 Google） |
-| hk-notify-swd-after-death.html | pending |
+| hk-notify-swd-after-death.html | requested 2026-12-10 |
 | hk-organ-donation-register.html | pending |
 | hk-orso-vs-mpf-beneficiary.html | pending |
 | hk-overseas-assets-estate.html | pending |
@@ -43,4 +44,5 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-tax-after-death.html | pending |
 | hk-vehicle-transfer-after-death.html | pending |
 | hk-will-epa-amd-which-first.html | requested 2026-12-09 |
+| hk-power-of-attorney-epa-guardianship-dementia.html | requested 2026-12-10 |
 | index.html | requested 2026-12-07 |

@@ -39,9 +39,9 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-subsidised-elderly-home-application.html | done (pin-elderly-home.png) | done medium.com/p/f9f6293e95cc | done /a/x1x6mzxn04hu |
 | hk-vehicle-transfer-after-death.html | done (pin-vehicle.png) | done medium.com/p/169c03c14260 | done /a/r9czxkykbnnc |
 | hk-property-transfer-after-death.html | done (pin-property.png) | done medium.com/p/695180655344 | done /a/04ea1ma4fj6q |
-| hk-epa-witness-doctor-solicitor.html | done (pin-epa-witness.png) | done medium.com/p/b3d1ff11ec1a | pending |
+| hk-epa-witness-doctor-solicitor.html | done (pin-epa-witness.png) | done medium.com/p/b3d1ff11ec1a | done /a/9yvuryaqwy2o |
 | hk-will-epa-amd-which-first.html | done (pin-will-epa-amd.png) | done medium.com/p/43665030a4e3 | pending |
-| hk-power-of-attorney-epa-guardianship-dementia.html | pending | pending | pending |
+| hk-power-of-attorney-epa-guardianship-dementia.html | done (pin-poa-dementia.png) | done medium.com/p/d5b6c01b4eb4 | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
