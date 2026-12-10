@@ -43,4 +43,4 @@
 
 - [x] 簽持久授權書：邊度搵醫生同律師見證、有冇長者或資助支援服務 — hk-epa-witness-doctor-solicitor.html
 - [x] 平安三寶（遺囑、持久授權書、預設醫療指示）：應該先做邊樣、要準備甚麼、大約要幾多錢 — hk-will-epa-amd-which-first.html
-- [ ] 一般授權書、持久授權書與監護令：家人開始失智時點揀
+- [x] 一般授權書、持久授權書與監護令：家人開始失智時點揀 — hk-power-of-attorney-epa-guardianship-dementia.html
