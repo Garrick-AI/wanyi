@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-11：要求咗 8 個（新文章 epa-attorney + 7 個舊 pending），冇撞配額；所有文章頁而家都已 requested 或 indexed。
 2026-12-10：要求咗 8 個（新文章 poa-dementia + 7 個舊 pending），冇撞配額；概述頁顯示 15 頁已編入索引、1 頁未編入（12-07 時只有 4 頁）。
 2026-12-09：要求咗 8 個（新文章 will-epa-amd + 7 個舊 pending），冇撞配額。
 2026-12-08：要求咗 hk-epa-witness 一個之後就「超過配額」（尋日用咗 12 個），其餘聽日再做。
@@ -34,15 +35,16 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-life-insurance-death-claim.html | requested 2026-12-07 |
 | hk-mpf-after-death.html | indexed（已喺 Google） |
 | hk-notify-swd-after-death.html | requested 2026-12-10 |
-| hk-organ-donation-register.html | pending |
-| hk-orso-vs-mpf-beneficiary.html | pending |
-| hk-overseas-assets-estate.html | pending |
+| hk-organ-donation-register.html | requested 2026-12-11 |
+| hk-orso-vs-mpf-beneficiary.html | requested 2026-12-11 |
+| hk-overseas-assets-estate.html | requested 2026-12-11 |
 | hk-property-transfer-after-death.html | requested 2026-12-07 |
-| hk-public-housing-tenancy-after-death.html | pending |
-| hk-small-estate-confirmation-notice.html | pending |
+| hk-public-housing-tenancy-after-death.html | requested 2026-12-11 |
+| hk-small-estate-confirmation-notice.html | requested 2026-12-11 |
 | hk-subsidised-elderly-home-application.html | requested 2026-12-07 |
-| hk-tax-after-death.html | pending |
-| hk-vehicle-transfer-after-death.html | pending |
+| hk-tax-after-death.html | requested 2026-12-11 |
+| hk-vehicle-transfer-after-death.html | requested 2026-12-11 |
 | hk-will-epa-amd-which-first.html | requested 2026-12-09 |
 | hk-power-of-attorney-epa-guardianship-dementia.html | requested 2026-12-10 |
+| hk-epa-attorney-duties-registration.html | requested 2026-12-11 |
 | index.html | requested 2026-12-07 |
