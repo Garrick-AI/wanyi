@@ -42,6 +42,7 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-epa-witness-doctor-solicitor.html | done (pin-epa-witness.png) | done medium.com/p/b3d1ff11ec1a | done /a/9yvuryaqwy2o |
 | hk-will-epa-amd-which-first.html | done (pin-will-epa-amd.png) | done medium.com/p/43665030a4e3 | pending |
 | hk-power-of-attorney-epa-guardianship-dementia.html | done (pin-poa-dementia.png) | done medium.com/p/d5b6c01b4eb4 | pending |
+| hk-epa-attorney-duties-registration.html | pending | pending | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
