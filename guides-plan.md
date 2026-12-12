@@ -45,3 +45,4 @@
 - [x] 平安三寶（遺囑、持久授權書、預設醫療指示）：應該先做邊樣、要準備甚麼、大約要幾多錢 — hk-will-epa-amd-which-first.html
 - [x] 一般授權書、持久授權書與監護令：家人開始失智時點揀 — hk-power-of-attorney-epa-guardianship-dementia.html
 - [x] 做持久授權書受權人：家人失智後點樣註冊、可以做甚麼、有甚麼責任 — hk-epa-attorney-duties-registration.html
+- [x] 家人離世後點知有沒有遺囑：查找平安紙、律師會遺囑搜查與銀行保管箱 — hk-find-deceased-will.html
