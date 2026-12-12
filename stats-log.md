@@ -23,3 +23,4 @@
 | 2026-12-09 | 0 | — | 0 | 0 | 0 | 9（30 日；+1，直接） | 0 | 昨日至今 2 次瀏覽：台灣 macOS 2（轉貼，epa-witness + will-epa-amd 新文章）；冇其他訪客；冇事件。免費清單下載 0。轉貼帶人：Pinterest 0／Medium 0／Matters 0 |
 | 2026-12-10 | 1 | Yahoo 1 | 0 | 0 | 0 | 9（30 日；冇新增） | 0 | 昨日至今 3 次瀏覽：台灣 macOS 2（轉貼，will-epa-amd + poa-dementia 新文章）；香港 Windows 1 經 Yahoo 入 hk-small-estate-confirmation-notice；冇事件。免費清單下載 0。轉貼帶人：Pinterest 0／Medium 0／Matters 0 |
 | 2026-12-11 | 0 | — | 0 | 0 | 0 | 10（30 日；+1，直接） | 0 | 昨日至今 2 次瀏覽：全部台灣 macOS Chrome（轉貼，poa-dementia + epa-attorney 新文章）；冇其他訪客；冇事件。免費清單下載 0。轉貼帶人：Pinterest 0／Medium 0／Matters 0 |
+| 2026-12-12 | 0 | — | 0 | 0 | 0 | 10（30 日；冇新增） | 0 | 昨日至今 2 次瀏覽：全部台灣 macOS Chrome（轉貼，epa-attorney + find-deceased-will 新文章）；冇其他訪客；冇事件。免費清單下載 0。轉貼帶人：Pinterest 0／Medium 0／Matters 0 |
