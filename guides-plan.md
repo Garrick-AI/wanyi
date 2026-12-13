@@ -38,6 +38,7 @@
 - [x] 申請資助安老院舍：統一評估、中央輪候冊與院舍券 — hk-subsidised-elderly-home-application.html
 - [x] 車主離世後：私家車過戶、註銷登記與保險手續 — hk-vehicle-transfer-after-death.html
 - [x] 業主離世後：物業轉名、轉歸同意書與土地註冊手續 — hk-property-transfer-after-death.html
+- [x] 家人離世後水電煤、電話及寬頻戶口：轉名、取消與退按金 — hk-utilities-telecom-accounts-after-death.html
 
 **2026-12-07 Search Console 觀察：** 過去 90 日 Google 曝光差唔多全部嚟自「持久授權書」相關搜尋（申請、收費、何時生效、流程、見證人資格、使唔使搵律師、有冇範本、邊啲機構幫手）。以下題目優先寫，寫嗰陣要連去 hk-enduring-power-of-attorney.html，並用香港人真係會打嘅問法做常見問題。
 
