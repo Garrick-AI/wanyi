@@ -42,8 +42,9 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-epa-witness-doctor-solicitor.html | done (pin-epa-witness.png) | done medium.com/p/b3d1ff11ec1a | done /a/9yvuryaqwy2o |
 | hk-will-epa-amd-which-first.html | done (pin-will-epa-amd.png) | done medium.com/p/43665030a4e3 | done /a/77fm6ac5l7sb |
 | hk-power-of-attorney-epa-guardianship-dementia.html | done (pin-poa-dementia.png) | done medium.com/p/d5b6c01b4eb4 | done /a/u0lf0oryykin |
-| hk-epa-attorney-duties-registration.html | done (pin-epa-attorney.png) | done medium.com/p/273249b5da4e | pending |
+| hk-epa-attorney-duties-registration.html | done (pin-epa-attorney.png) | done medium.com/p/273249b5da4e | done /a/x66dnho7nmx4 |
 | hk-find-deceased-will.html | done (pin-find-will.png) | done medium.com/p/6d49f8e15335 | pending |
+| hk-utilities-telecom-accounts-after-death.html | done (pin-utilities.png) | done medium.com/p/fd5003c8d6d0 | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
