@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-14：新文章 community-care-voucher 要求咗；12-07 嗰批 11 頁再查，10 頁已入 Google（包括首頁），grant-of-probate 仍未入，再要求。概述頁：36 頁已編入索引、3 頁未編入。
 2026-12-13：新文章 utilities-telecom 要求咗；其餘全部已 requested，未有超過 7 日要再查嘅（12-07 嗰批聽日再查）。
 2026-12-12：新文章 find-deceased-will 要求咗（第一次撳出「發生錯誤」，再撳就成功）；其餘全部已 requested，未有超過 7 日要再查嘅。
 2026-12-11：要求咗 8 個（新文章 epa-attorney + 7 個舊 pending），冇撞配額；所有文章頁而家都已 requested 或 indexed。
@@ -12,9 +13,9 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | 頁面 | 狀態 |
 |---|---|
 | hk-advance-care-planning.html | requested 2026-12-09 |
-| hk-advance-medical-directive.html | requested 2026-12-07 |
+| hk-advance-medical-directive.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-after-death-checklist.html | indexed（已喺 Google） |
-| hk-bank-account-after-death.html | requested 2026-12-07 |
+| hk-bank-account-after-death.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-civil-service-pension-after-death.html | requested 2026-12-09 |
 | hk-columbarium-niche-and-green-burial.html | requested 2026-12-09 |
 | hk-coroner-reportable-death.html | requested 2026-12-09 |
@@ -24,26 +25,26 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-digital-legacy.html | requested 2026-12-09 |
 | hk-enduring-power-of-attorney.html | indexed（已喺 Google） |
 | hk-executor-duties.html | requested 2026-12-10 |
-| hk-funeral-arrangements.html | requested 2026-12-07 |
-| hk-grant-of-probate.html | requested 2026-12-07 |
+| hk-funeral-arrangements.html | indexed（2026-12-14 再查已喺 Google） |
+| hk-grant-of-probate.html | requested 2026-12-14（12-07 要求後「已檢索 - 目前尚未建立索引」，再要求） |
 | hk-guardian-for-children-in-will.html | requested 2026-12-10 |
 | hk-guardianship-board-order.html | requested 2026-12-10 |
 | hk-hospital-admission-info.html | requested 2026-12-10 |
-| hk-how-to-make-a-will.html | requested 2026-12-07 |
+| hk-how-to-make-a-will.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-important-family-documents.html | requested 2026-12-10 |
-| hk-intestacy-distribution.html | requested 2026-12-07 |
+| hk-intestacy-distribution.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-joint-tenancy-vs-tenancy-in-common.html | requested 2026-12-10 |
-| hk-letters-of-administration.html | requested 2026-12-07 |
-| hk-life-insurance-death-claim.html | requested 2026-12-07 |
+| hk-letters-of-administration.html | indexed（2026-12-14 再查已喺 Google） |
+| hk-life-insurance-death-claim.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-mpf-after-death.html | indexed（已喺 Google） |
 | hk-notify-swd-after-death.html | requested 2026-12-10 |
 | hk-organ-donation-register.html | requested 2026-12-11 |
 | hk-orso-vs-mpf-beneficiary.html | requested 2026-12-11 |
 | hk-overseas-assets-estate.html | requested 2026-12-11 |
-| hk-property-transfer-after-death.html | requested 2026-12-07 |
+| hk-property-transfer-after-death.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-public-housing-tenancy-after-death.html | requested 2026-12-11 |
 | hk-small-estate-confirmation-notice.html | requested 2026-12-11 |
-| hk-subsidised-elderly-home-application.html | requested 2026-12-07 |
+| hk-subsidised-elderly-home-application.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-tax-after-death.html | requested 2026-12-11 |
 | hk-vehicle-transfer-after-death.html | requested 2026-12-11 |
 | hk-will-epa-amd-which-first.html | requested 2026-12-09 |
@@ -51,4 +52,9 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-epa-attorney-duties-registration.html | requested 2026-12-11 |
 | hk-find-deceased-will.html | requested 2026-12-12 |
 | hk-utilities-telecom-accounts-after-death.html | requested 2026-12-13 |
-| index.html | requested 2026-12-07 |
+| hk-community-care-service-voucher.html | requested 2026-12-14 |
+| index.html | indexed（2026-12-14 再查已喺 Google） |
+
+## 每週 Search Console 小結
+- 2026-12-14（週一）：sitemap.xml 狀態仍係「無法擷取」（上次讀取 2026-12-07，已送出 0；檔案本身 XML 有效、44 個網址）。過去 28 日（11-14 至 12-11）總點擊 4、曝光 311、平均點閱率 1.3%、平均排序 47.7；曝光喺 12 月第二週明顯上升。頭 10 個查詢：持久授權書何時生效 (21)、持久授權書 申請 (21)、持久授權書 流程 (19)、持久授權書 收費 (19)、持久授權書 常見問題 (17)、持久授權書何時生效及法律效力時間？(6)、持久授權書見證人資格 (4)、遺產物業 轉名費用 (4)、遺產物業 轉名 (4)、遺產物業 轉名時間 (4)；全部 0 點擊。
+
