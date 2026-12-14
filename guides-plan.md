@@ -47,3 +47,4 @@
 - [x] 一般授權書、持久授權書與監護令：家人開始失智時點揀 — hk-power-of-attorney-epa-guardianship-dementia.html
 - [x] 做持久授權書受權人：家人失智後點樣註冊、可以做甚麼、有甚麼責任 — hk-epa-attorney-duties-registration.html
 - [x] 家人離世後點知有沒有遺囑：查找平安紙、律師會遺囑搜查與銀行保管箱 — hk-find-deceased-will.html
+- [x] 長者社區照顧服務券（社區券）：資格、申請、共付額與服務 — hk-community-care-service-voucher.html
