@@ -48,3 +48,4 @@
 - [x] 做持久授權書受權人：家人失智後點樣註冊、可以做甚麼、有甚麼責任 — hk-epa-attorney-duties-registration.html
 - [x] 家人離世後點知有沒有遺囑：查找平安紙、律師會遺囑搜查與銀行保管箱 — hk-find-deceased-will.html
 - [x] 長者社區照顧服務券（社區券）：資格、申請、共付額與服務 — hk-community-care-service-voucher.html
+- [x] 護老者津貼（低收入家庭護老者生活津貼）：資格、入息上限、申請與申報 — hk-carer-allowance-elderly.html
