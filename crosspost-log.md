@@ -45,8 +45,9 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-epa-attorney-duties-registration.html | done (pin-epa-attorney.png) | done medium.com/p/273249b5da4e | done /a/x66dnho7nmx4 |
 | hk-find-deceased-will.html | done (pin-find-will.png) | done medium.com/p/6d49f8e15335 | done /a/pz0vgzagkp6h |
 | hk-utilities-telecom-accounts-after-death.html | done (pin-utilities.png) | done medium.com/p/fd5003c8d6d0 | done /a/pc2t2wrrt7g6 |
-| hk-community-care-service-voucher.html | done (pin-care-voucher.png) | done medium.com/p/64a3d846e213 | pending |
+| hk-community-care-service-voucher.html | done (pin-care-voucher.png) | done medium.com/p/64a3d846e213 | done /a/cgunsas3x34t |
 | hk-carer-allowance-elderly.html | done (pin-carer-allowance.png) | done medium.com/p/5cce507ec622 | pending |
+| hk-reverse-mortgage-after-death.html | done (pin-reverse-mortgage.png) | done medium.com/p/5a4c290678f0 | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 

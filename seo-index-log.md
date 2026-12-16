@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-16：新文章 reverse-mortgage-after-death 要求咗；epa-witness 再查已入 Google（indexed）。12-09 嗰批聽日滿 7 日再查。
 2026-12-15：新文章 carer-allowance-elderly 要求咗；其餘全部已 requested，未有超過 7 日要再查嘅（epa-witness 12-08 聽日再查）。
 2026-12-14：新文章 community-care-voucher 要求咗；12-07 嗰批 11 頁再查，10 頁已入 Google（包括首頁），grant-of-probate 仍未入，再要求。概述頁：36 頁已編入索引、3 頁未編入。
 2026-12-13：新文章 utilities-telecom 要求咗；其餘全部已 requested，未有超過 7 日要再查嘅（12-07 嗰批聽日再查）。
@@ -22,7 +23,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-coroner-reportable-death.html | requested 2026-12-09 |
 | hk-deceased-credit-card-debt.html | requested 2026-12-09 |
 | hk-dementia-early-legal-financial-planning.html | requested 2026-12-09 |
-| hk-epa-witness-doctor-solicitor.html | requested 2026-12-08 |
+| hk-epa-witness-doctor-solicitor.html | indexed（2026-12-16 確認） |
 | hk-digital-legacy.html | requested 2026-12-09 |
 | hk-enduring-power-of-attorney.html | indexed（已喺 Google） |
 | hk-executor-duties.html | requested 2026-12-10 |
@@ -55,6 +56,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-utilities-telecom-accounts-after-death.html | requested 2026-12-13 |
 | hk-community-care-service-voucher.html | requested 2026-12-14 |
 | hk-carer-allowance-elderly.html | requested 2026-12-15 |
+| hk-reverse-mortgage-after-death.html | requested 2026-12-16 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
