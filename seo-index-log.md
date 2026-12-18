@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-18：新文章 death-outside-hong-kong-repatriation 要求咗；12-10 嗰批 8 頁再查，6 頁已入 Google，executor-duties 同 guardianship-board-order 仍未入，再要求。
 2026-12-17：新文章 inheritance-family-provision-claim 要求咗；12-09 嗰批 8 頁再查，6 頁已入 Google，civil-service-pension 同 deceased-credit-card-debt 仍未入，再要求。
 2026-12-16：新文章 reverse-mortgage-after-death 要求咗；epa-witness 再查已入 Google（indexed）。12-09 嗰批聽日滿 7 日再查。
 2026-12-15：新文章 carer-allowance-elderly 要求咗；其餘全部已 requested，未有超過 7 日要再查嘅（epa-witness 12-08 聽日再查）。
@@ -27,20 +28,20 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-epa-witness-doctor-solicitor.html | indexed（2026-12-16 確認） |
 | hk-digital-legacy.html | indexed（2026-12-17 確認） |
 | hk-enduring-power-of-attorney.html | indexed（已喺 Google） |
-| hk-executor-duties.html | requested 2026-12-10 |
+| hk-executor-duties.html | requested 2026-12-18（12-10 要求後仍未入，再要求） |
 | hk-funeral-arrangements.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-grant-of-probate.html | requested 2026-12-14（12-07 要求後「已檢索 - 目前尚未建立索引」，再要求） |
-| hk-guardian-for-children-in-will.html | requested 2026-12-10 |
-| hk-guardianship-board-order.html | requested 2026-12-10 |
-| hk-hospital-admission-info.html | requested 2026-12-10 |
+| hk-guardian-for-children-in-will.html | indexed（2026-12-18 確認） |
+| hk-guardianship-board-order.html | requested 2026-12-18（12-10 要求後仍未入，再要求） |
+| hk-hospital-admission-info.html | indexed（2026-12-18 確認） |
 | hk-how-to-make-a-will.html | indexed（2026-12-14 再查已喺 Google） |
-| hk-important-family-documents.html | requested 2026-12-10 |
+| hk-important-family-documents.html | indexed（2026-12-18 確認） |
 | hk-intestacy-distribution.html | indexed（2026-12-14 再查已喺 Google） |
-| hk-joint-tenancy-vs-tenancy-in-common.html | requested 2026-12-10 |
+| hk-joint-tenancy-vs-tenancy-in-common.html | indexed（2026-12-18 確認） |
 | hk-letters-of-administration.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-life-insurance-death-claim.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-mpf-after-death.html | indexed（已喺 Google） |
-| hk-notify-swd-after-death.html | requested 2026-12-10 |
+| hk-notify-swd-after-death.html | indexed（2026-12-18 確認） |
 | hk-organ-donation-register.html | requested 2026-12-11 |
 | hk-orso-vs-mpf-beneficiary.html | requested 2026-12-11 |
 | hk-overseas-assets-estate.html | requested 2026-12-11 |
@@ -51,7 +52,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-tax-after-death.html | requested 2026-12-11 |
 | hk-vehicle-transfer-after-death.html | requested 2026-12-11 |
 | hk-will-epa-amd-which-first.html | indexed（2026-12-17 確認） |
-| hk-power-of-attorney-epa-guardianship-dementia.html | requested 2026-12-10 |
+| hk-power-of-attorney-epa-guardianship-dementia.html | indexed（2026-12-18 確認） |
 | hk-epa-attorney-duties-registration.html | requested 2026-12-11 |
 | hk-find-deceased-will.html | requested 2026-12-12 |
 | hk-utilities-telecom-accounts-after-death.html | requested 2026-12-13 |
@@ -59,6 +60,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-carer-allowance-elderly.html | requested 2026-12-15 |
 | hk-reverse-mortgage-after-death.html | requested 2026-12-16 |
 | hk-inheritance-family-provision-claim.html | requested 2026-12-17 |
+| hk-death-outside-hong-kong-repatriation.html | requested 2026-12-18 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
