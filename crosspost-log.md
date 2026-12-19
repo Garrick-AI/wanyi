@@ -48,8 +48,9 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-community-care-service-voucher.html | done (pin-care-voucher.png) | done medium.com/p/64a3d846e213 | done /a/cgunsas3x34t |
 | hk-carer-allowance-elderly.html | done (pin-carer-allowance.png) | done medium.com/p/5cce507ec622 | done /a/63lw60ooyeij |
 | hk-reverse-mortgage-after-death.html | done (pin-reverse-mortgage.png) | done medium.com/p/5a4c290678f0 | done /a/y2b8abfa5c6c |
-| hk-inheritance-family-provision-claim.html | done (pin-family-provision.png) | done medium.com/p/0c932934499f | pending |
+| hk-inheritance-family-provision-claim.html | done (pin-family-provision.png) | done medium.com/p/0c932934499f | done /a/5wer5bd8y8cw |
 | hk-death-outside-hong-kong-repatriation.html | done (pin-repatriation.png) | done medium.com/p/8e087f515fc8 | pending |
+| hk-shares-securities-after-death.html | done (pin-shares.png) | done medium.com/p/8f919a2fb695 | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 

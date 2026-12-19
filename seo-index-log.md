@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-19：新文章 shares-securities-after-death 要求咗；12-11 嗰批 8 頁再查，全部已入 Google（indexed）。
 2026-12-18：新文章 death-outside-hong-kong-repatriation 要求咗；12-10 嗰批 8 頁再查，6 頁已入 Google，executor-duties 同 guardianship-board-order 仍未入，再要求。
 2026-12-17：新文章 inheritance-family-provision-claim 要求咗；12-09 嗰批 8 頁再查，6 頁已入 Google，civil-service-pension 同 deceased-credit-card-debt 仍未入，再要求。
 2026-12-16：新文章 reverse-mortgage-after-death 要求咗；epa-witness 再查已入 Google（indexed）。12-09 嗰批聽日滿 7 日再查。
@@ -42,18 +43,18 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-life-insurance-death-claim.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-mpf-after-death.html | indexed（已喺 Google） |
 | hk-notify-swd-after-death.html | indexed（2026-12-18 確認） |
-| hk-organ-donation-register.html | requested 2026-12-11 |
-| hk-orso-vs-mpf-beneficiary.html | requested 2026-12-11 |
-| hk-overseas-assets-estate.html | requested 2026-12-11 |
+| hk-organ-donation-register.html | indexed（2026-12-19 確認） |
+| hk-orso-vs-mpf-beneficiary.html | indexed（2026-12-19 確認） |
+| hk-overseas-assets-estate.html | indexed（2026-12-19 確認） |
 | hk-property-transfer-after-death.html | indexed（2026-12-14 再查已喺 Google） |
-| hk-public-housing-tenancy-after-death.html | requested 2026-12-11 |
-| hk-small-estate-confirmation-notice.html | requested 2026-12-11 |
+| hk-public-housing-tenancy-after-death.html | indexed（2026-12-19 確認） |
+| hk-small-estate-confirmation-notice.html | indexed（2026-12-19 確認） |
 | hk-subsidised-elderly-home-application.html | indexed（2026-12-14 再查已喺 Google） |
-| hk-tax-after-death.html | requested 2026-12-11 |
-| hk-vehicle-transfer-after-death.html | requested 2026-12-11 |
+| hk-tax-after-death.html | indexed（2026-12-19 確認） |
+| hk-vehicle-transfer-after-death.html | indexed（2026-12-19 確認） |
 | hk-will-epa-amd-which-first.html | indexed（2026-12-17 確認） |
 | hk-power-of-attorney-epa-guardianship-dementia.html | indexed（2026-12-18 確認） |
-| hk-epa-attorney-duties-registration.html | requested 2026-12-11 |
+| hk-epa-attorney-duties-registration.html | indexed（2026-12-19 確認） |
 | hk-find-deceased-will.html | requested 2026-12-12 |
 | hk-utilities-telecom-accounts-after-death.html | requested 2026-12-13 |
 | hk-community-care-service-voucher.html | requested 2026-12-14 |
@@ -61,6 +62,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-reverse-mortgage-after-death.html | requested 2026-12-16 |
 | hk-inheritance-family-provision-claim.html | requested 2026-12-17 |
 | hk-death-outside-hong-kong-repatriation.html | requested 2026-12-18 |
+| hk-shares-securities-after-death.html | requested 2026-12-19 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
