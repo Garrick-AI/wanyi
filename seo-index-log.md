@@ -55,7 +55,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-will-epa-amd-which-first.html | indexed（2026-12-17 確認） |
 | hk-power-of-attorney-epa-guardianship-dementia.html | indexed（2026-12-18 確認） |
 | hk-epa-attorney-duties-registration.html | indexed（2026-12-19 確認） |
-| hk-find-deceased-will.html | requested 2026-12-12 |
+| hk-find-deceased-will.html | indexed（2026-12-20 確認） |
 | hk-utilities-telecom-accounts-after-death.html | requested 2026-12-13 |
 | hk-community-care-service-voucher.html | requested 2026-12-14 |
 | hk-carer-allowance-elderly.html | requested 2026-12-15 |
@@ -63,6 +63,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-inheritance-family-provision-claim.html | requested 2026-12-17 |
 | hk-death-outside-hong-kong-repatriation.html | requested 2026-12-18 |
 | hk-shares-securities-after-death.html | requested 2026-12-19 |
+| hk-foreign-domestic-helper-employer-death.html | requested 2026-12-20 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結

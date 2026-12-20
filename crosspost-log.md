@@ -51,6 +51,7 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-inheritance-family-provision-claim.html | done (pin-family-provision.png) | done medium.com/p/0c932934499f | done /a/5wer5bd8y8cw |
 | hk-death-outside-hong-kong-repatriation.html | done (pin-repatriation.png) | done medium.com/p/8e087f515fc8 | pending |
 | hk-shares-securities-after-death.html | done (pin-shares.png) | done medium.com/p/8f919a2fb695 | pending |
+| hk-foreign-domestic-helper-employer-death.html | done (pin-fdh.png) | done medium.com/p/313278de6238 | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
