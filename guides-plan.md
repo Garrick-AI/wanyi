@@ -53,3 +53,4 @@
 - [x] 遺囑冇分畀我可以點？《財產繼承（供養遺屬及受養人）條例》申索資格與時限 — hk-inheritance-family-provision-claim.html
 - [x] 家人在內地或海外離世：遺體或骨灰運返香港的手續（DH 2437、1868） — hk-death-outside-hong-kong-repatriation.html
 - [x] 家人離世後股票點處理：證券戶口、聯名戶口、實物股票與無紙證券市場 — hk-shares-securities-after-death.html
+- [x] 僱主離世後外傭點處理：合約終止、7 日內通知入境處與轉由家人聘用 — hk-foreign-domestic-helper-employer-death.html
