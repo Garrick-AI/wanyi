@@ -5,6 +5,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 2026-12-18：新文章 death-outside-hong-kong-repatriation 要求咗；12-10 嗰批 8 頁再查，6 頁已入 Google，executor-duties 同 guardianship-board-order 仍未入，再要求。
 2026-12-17：新文章 inheritance-family-provision-claim 要求咗；12-09 嗰批 8 頁再查，6 頁已入 Google，civil-service-pension 同 deceased-credit-card-debt 仍未入，再要求。
 2026-12-16：新文章 reverse-mortgage-after-death 要求咗；epa-witness 再查已入 Google（indexed）。12-09 嗰批聽日滿 7 日再查。
+2026-12-21：新文章 elderly-health-care-voucher 要求咗；utilities-telecom（12-13 要求）再查已入 Google。概述頁（12-18 更新）顯示 43 頁已編入索引、2 頁「已檢索 - 目前尚未建立索引」。
 2026-12-15：新文章 carer-allowance-elderly 要求咗；其餘全部已 requested，未有超過 7 日要再查嘅（epa-witness 12-08 聽日再查）。
 2026-12-14：新文章 community-care-voucher 要求咗；12-07 嗰批 11 頁再查，10 頁已入 Google（包括首頁），grant-of-probate 仍未入，再要求。概述頁：36 頁已編入索引、3 頁未編入。
 2026-12-13：新文章 utilities-telecom 要求咗；其餘全部已 requested，未有超過 7 日要再查嘅（12-07 嗰批聽日再查）。
@@ -56,7 +57,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-power-of-attorney-epa-guardianship-dementia.html | indexed（2026-12-18 確認） |
 | hk-epa-attorney-duties-registration.html | indexed（2026-12-19 確認） |
 | hk-find-deceased-will.html | indexed（2026-12-20 確認） |
-| hk-utilities-telecom-accounts-after-death.html | requested 2026-12-13 |
+| hk-utilities-telecom-accounts-after-death.html | indexed（2026-12-21 確認） |
 | hk-community-care-service-voucher.html | requested 2026-12-14 |
 | hk-carer-allowance-elderly.html | requested 2026-12-15 |
 | hk-reverse-mortgage-after-death.html | requested 2026-12-16 |
@@ -64,8 +65,9 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-death-outside-hong-kong-repatriation.html | requested 2026-12-18 |
 | hk-shares-securities-after-death.html | requested 2026-12-19 |
 | hk-foreign-domestic-helper-employer-death.html | requested 2026-12-20 |
+| hk-elderly-health-care-voucher.html | requested 2026-12-21 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
 - 2026-12-14（週一）：sitemap.xml 狀態仍係「無法擷取」（上次讀取 2026-12-07，已送出 0；檔案本身 XML 有效、44 個網址）。過去 28 日（11-14 至 12-11）總點擊 4、曝光 311、平均點閱率 1.3%、平均排序 47.7；曝光喺 12 月第二週明顯上升。頭 10 個查詢：持久授權書何時生效 (21)、持久授權書 申請 (21)、持久授權書 流程 (19)、持久授權書 收費 (19)、持久授權書 常見問題 (17)、持久授權書何時生效及法律效力時間？(6)、持久授權書見證人資格 (4)、遺產物業 轉名費用 (4)、遺產物業 轉名 (4)、遺產物業 轉名時間 (4)；全部 0 點擊。
-
+- 2026-12-21（週一）：sitemap.xml 狀態仍係「無法擷取」（上次讀取 2026-12-07，已送出 0）。過去 28 日（11-22 至 12-19）總點擊 14、曝光 1,079、平均點閱率 1.3%、平均排序 36.5（上週 28 日：點擊 4、曝光 311、排序 47.7）。已編入索引 43 頁、未編入 2 頁。頭 10 個查詢：持久授權書 申請 (34)、持久授權書 流程 (33)、持久授權書何時生效 (30)、持久授權書 常見問題 (26)、持久授權書 收費 (20)、綠色殯葬申請 (14)、遺產物業 轉名時間 (12)、遺產物業 轉名 (12)、持久授權書係咩？香港有邊啲機構有講解服務？(11)、遺產物業 轉名費用 (11)；頭 10 個全部 0 點擊。
