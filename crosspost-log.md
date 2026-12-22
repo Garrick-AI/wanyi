@@ -53,6 +53,7 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-shares-securities-after-death.html | done (pin-shares.png) | done medium.com/p/8f919a2fb695 | pending |
 | hk-foreign-domestic-helper-employer-death.html | done (pin-fdh.png) | done medium.com/p/313278de6238 | pending |
 | hk-elderly-health-care-voucher.html | done (pin-health-voucher.png) | done medium.com/p/725da75eb924 | pending |
+| hk-old-age-living-allowance.html | done (pin-oala.png) | done medium.com/p/6fd1aabf88b2 | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
