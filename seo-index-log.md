@@ -11,6 +11,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 2026-12-14：新文章 community-care-voucher 要求咗；12-07 嗰批 11 頁再查，10 頁已入 Google（包括首頁），grant-of-probate 仍未入，再要求。概述頁：36 頁已編入索引、3 頁未編入。
 2026-12-13：新文章 utilities-telecom 要求咗；其餘全部已 requested，未有超過 7 日要再查嘅（12-07 嗰批聽日再查）。
 2026-12-12：新文章 find-deceased-will 要求咗（第一次撳出「發生錯誤」，再撳就成功）；其餘全部已 requested，未有超過 7 日要再查嘅。
+2026-12-23：要求咗 2 個（新文章 personal-emergency-link + reverse-mortgage 重新要求）；carer-allowance 已入 Google。冇撞配額。
 2026-12-11：要求咗 8 個（新文章 epa-attorney + 7 個舊 pending），冇撞配額；所有文章頁而家都已 requested 或 indexed。
 2026-12-10：要求咗 8 個（新文章 poa-dementia + 7 個舊 pending），冇撞配額；概述頁顯示 15 頁已編入索引、1 頁未編入（12-07 時只有 4 頁）。
 2026-12-09：要求咗 8 個（新文章 will-epa-amd + 7 個舊 pending），冇撞配額。
@@ -60,14 +61,15 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-find-deceased-will.html | indexed（2026-12-20 確認） |
 | hk-utilities-telecom-accounts-after-death.html | indexed（2026-12-21 確認） |
 | hk-community-care-service-voucher.html | requested 2026-12-22（12-14 要求後仍未入，再要求） |
-| hk-carer-allowance-elderly.html | requested 2026-12-15 |
-| hk-reverse-mortgage-after-death.html | requested 2026-12-16 |
+| hk-carer-allowance-elderly.html | indexed（2026-12-23 查已喺 Google） |
+| hk-reverse-mortgage-after-death.html | requested 2026-12-23（12-16 要求後仍未入：已檢索－目前尚未建立索引，再要求） |
 | hk-inheritance-family-provision-claim.html | requested 2026-12-17 |
 | hk-death-outside-hong-kong-repatriation.html | requested 2026-12-18 |
 | hk-shares-securities-after-death.html | requested 2026-12-19 |
 | hk-foreign-domestic-helper-employer-death.html | requested 2026-12-20 |
 | hk-elderly-health-care-voucher.html | requested 2026-12-21 |
 | hk-old-age-living-allowance.html | requested 2026-12-22 |
+| hk-personal-emergency-link-elderly.html | requested 2026-12-23 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結

@@ -54,6 +54,7 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-foreign-domestic-helper-employer-death.html | done (pin-fdh.png) | done medium.com/p/313278de6238 | pending |
 | hk-elderly-health-care-voucher.html | done (pin-health-voucher.png) | done medium.com/p/725da75eb924 | pending |
 | hk-old-age-living-allowance.html | done (pin-oala.png) | done medium.com/p/6fd1aabf88b2 | pending |
+| hk-personal-emergency-link-elderly.html | pending（圖已整好：pin-emergency-link.png） | pending | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
