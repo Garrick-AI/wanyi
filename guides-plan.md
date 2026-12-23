@@ -56,3 +56,4 @@
 - [x] 僱主離世後外傭點處理：合約終止、7 日內通知入境處與轉由家人聘用 — hk-foreign-domestic-helper-employer-death.html
 - [x] 長者醫療券點用：金額、累積上限、夫婦共用、獎賞與離世後餘額 — hk-elderly-health-care-voucher.html
 - [x] 長者生活津貼（長生津）點申請：資格、入息資產上限、金額與領取期間責任 — hk-old-age-living-allowance.html
+- [x] 平安鐘（緊急召援系統）點申請：綜援特別津貼、公屋及房協資助、關愛隊轉介 — hk-personal-emergency-link-elderly.html
