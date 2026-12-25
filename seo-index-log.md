@@ -72,6 +72,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-old-age-living-allowance.html | requested 2026-12-22 |
 | hk-personal-emergency-link-elderly.html | requested 2026-12-23 |
 | hk-old-age-allowance.html | requested 2026-12-25 |
+| hk-elderly-respite-service.html | requested 2026-12-25 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
