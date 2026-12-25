@@ -58,3 +58,4 @@
 - [x] 長者生活津貼（長生津）點申請：資格、入息資產上限、金額與領取期間責任 — hk-old-age-living-allowance.html
 - [x] 平安鐘（緊急召援系統）點申請：綜援特別津貼、公屋及房協資助、關愛隊轉介 — hk-personal-emergency-link-elderly.html
 - [x] 高齡津貼（生果金）點申請：資格、金額、每年留港 60 日與廣東／福建計劃 — hk-old-age-allowance.html
+- [x] 長者暫託服務（住宿暫託、日間暫託）：資格、申請、收費與每年 42 日上限 — hk-elderly-respite-service.html
