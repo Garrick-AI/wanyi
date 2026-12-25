@@ -64,6 +64,7 @@ Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both do
 - Matters: at most 1 article per day (publishing is rate limited; ACTION_LIMIT_EXCEEDED means try again tomorrow).
 - Medium: import from the guide URL with `?utm_source=medium` (from 2026-12-08), so the "Originally published at" link shows up as Medium in GoatCounter. The guide's own rel=canonical keeps Google on the clean URL.
 - Pinterest: board 香港家庭實用指南 Hong Kong Family Guides (the only board), link to the guide URL with `?utm_source=pinterest` (from 2026-12-08).
+- Matters (2026-12-25): matters.town no longer resolves; matters.news now redirects to https://matters.icu/ , which loads. Use matters.icu (e.g. https://matters.icu/me/drafts/new). Chrome was not signed in on matters.icu as of 12-25; Garrick needs to sign in there once.
 - Matters: `tools/matters_html.py` adds `?utm_source=matters` to every link back to the site.
 
 ## Tools
