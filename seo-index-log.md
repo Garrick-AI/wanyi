@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-26：新文章 cssa-elderly 要求咗；shares-securities（12-19 要求）再查已入 Google（indexed）。
 2026-12-25：新文章 old-age-allowance 要求咗；12-17／12-18 嗰批 6 頁再查：executor-duties、inheritance-family-provision、repatriation 已入 Google；civil-service-pension、deceased-credit-card-debt、guardianship-board-order 仍未入，再要求（第三次）。概述頁：46 頁已編入索引、2 頁未編入；28 日網頁搜尋總點擊 25。
 2026-12-19：新文章 shares-securities-after-death 要求咗；12-11 嗰批 8 頁再查，全部已入 Google（indexed）。
 2026-12-18：新文章 death-outside-hong-kong-repatriation 要求咗；12-10 嗰批 8 頁再查，6 頁已入 Google，executor-duties 同 guardianship-board-order 仍未入，再要求。
@@ -66,13 +67,14 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-reverse-mortgage-after-death.html | requested 2026-12-23（12-16 要求後仍未入：已檢索－目前尚未建立索引，再要求） |
 | hk-inheritance-family-provision-claim.html | indexed（2026-12-25 確認） |
 | hk-death-outside-hong-kong-repatriation.html | indexed（2026-12-25 確認） |
-| hk-shares-securities-after-death.html | requested 2026-12-19 |
+| hk-shares-securities-after-death.html | indexed |
 | hk-foreign-domestic-helper-employer-death.html | requested 2026-12-20 |
 | hk-elderly-health-care-voucher.html | requested 2026-12-21 |
 | hk-old-age-living-allowance.html | requested 2026-12-22 |
 | hk-personal-emergency-link-elderly.html | requested 2026-12-23 |
 | hk-old-age-allowance.html | requested 2026-12-25 |
 | hk-elderly-respite-service.html | requested 2026-12-25 |
+| hk-cssa-elderly.html | requested 2026-12-26 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
