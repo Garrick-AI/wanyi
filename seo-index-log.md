@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-27：新文章 disability-allowance 要求咗；其餘全部已 requested 或 indexed，未有超過 7 日要再查嘅（FDH 12-20 聽日再查）。
 2026-12-26：新文章 cssa-elderly 要求咗；shares-securities（12-19 要求）再查已入 Google（indexed）。
 2026-12-25：新文章 old-age-allowance 要求咗；12-17／12-18 嗰批 6 頁再查：executor-duties、inheritance-family-provision、repatriation 已入 Google；civil-service-pension、deceased-credit-card-debt、guardianship-board-order 仍未入，再要求（第三次）。概述頁：46 頁已編入索引、2 頁未編入；28 日網頁搜尋總點擊 25。
 2026-12-19：新文章 shares-securities-after-death 要求咗；12-11 嗰批 8 頁再查，全部已入 Google（indexed）。
@@ -75,6 +76,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-old-age-allowance.html | requested 2026-12-25 |
 | hk-elderly-respite-service.html | requested 2026-12-25 |
 | hk-cssa-elderly.html | requested 2026-12-26 |
+| hk-disability-allowance.html | requested 2026-12-27 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
