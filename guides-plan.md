@@ -60,3 +60,4 @@
 - [x] 高齡津貼（生果金）點申請：資格、金額、每年留港 60 日與廣東／福建計劃 — hk-old-age-allowance.html
 - [x] 長者暫託服務（住宿暫託、日間暫託）：資格、申請、收費與每年 42 日上限 — hk-elderly-respite-service.html
 - [x] 長者綜援點申請：資格、資產上限、每月金額、離港寬限與離世後殮葬費津貼 — hk-cssa-elderly.html
+- [x] 傷殘津貼點申請：普通／高額傷殘津貼資格、醫生評估、金額與長者注意事項 — hk-disability-allowance.html
