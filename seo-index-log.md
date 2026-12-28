@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-28：新文章 employee-death-long-service-payment-compensation 要求咗；FDH（12-20 要求）再查已入 Google（indexed）。概述頁：49 頁已編入索引、2 頁未編入。
 2026-12-27：新文章 disability-allowance 要求咗；其餘全部已 requested 或 indexed，未有超過 7 日要再查嘅（FDH 12-20 聽日再查）。
 2026-12-26：新文章 cssa-elderly 要求咗；shares-securities（12-19 要求）再查已入 Google（indexed）。
 2026-12-25：新文章 old-age-allowance 要求咗；12-17／12-18 嗰批 6 頁再查：executor-duties、inheritance-family-provision、repatriation 已入 Google；civil-service-pension、deceased-credit-card-debt、guardianship-board-order 仍未入，再要求（第三次）。概述頁：46 頁已編入索引、2 頁未編入；28 日網頁搜尋總點擊 25。
@@ -69,7 +70,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-inheritance-family-provision-claim.html | indexed（2026-12-25 確認） |
 | hk-death-outside-hong-kong-repatriation.html | indexed（2026-12-25 確認） |
 | hk-shares-securities-after-death.html | indexed |
-| hk-foreign-domestic-helper-employer-death.html | requested 2026-12-20 |
+| hk-foreign-domestic-helper-employer-death.html | indexed（2026-12-28 確認） |
 | hk-elderly-health-care-voucher.html | requested 2026-12-21 |
 | hk-old-age-living-allowance.html | requested 2026-12-22 |
 | hk-personal-emergency-link-elderly.html | requested 2026-12-23 |
@@ -77,9 +78,12 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-elderly-respite-service.html | requested 2026-12-25 |
 | hk-cssa-elderly.html | requested 2026-12-26 |
 | hk-disability-allowance.html | requested 2026-12-27 |
+| hk-employee-death-long-service-payment-compensation.html | requested 2026-12-28 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
 - 2026-12-14（週一）：sitemap.xml 狀態仍係「無法擷取」（上次讀取 2026-12-07，已送出 0；檔案本身 XML 有效、44 個網址）。過去 28 日（11-14 至 12-11）總點擊 4、曝光 311、平均點閱率 1.3%、平均排序 47.7；曝光喺 12 月第二週明顯上升。頭 10 個查詢：持久授權書何時生效 (21)、持久授權書 申請 (21)、持久授權書 流程 (19)、持久授權書 收費 (19)、持久授權書 常見問題 (17)、持久授權書何時生效及法律效力時間？(6)、持久授權書見證人資格 (4)、遺產物業 轉名費用 (4)、遺產物業 轉名 (4)、遺產物業 轉名時間 (4)；全部 0 點擊。
 - 2026-12-21（週一）：sitemap.xml 狀態仍係「無法擷取」（上次讀取 2026-12-07，已送出 0）。過去 28 日（11-22 至 12-19）總點擊 14、曝光 1,079、平均點閱率 1.3%、平均排序 36.5（上週 28 日：點擊 4、曝光 311、排序 47.7）。已編入索引 43 頁、未編入 2 頁。頭 10 個查詢：持久授權書 申請 (34)、持久授權書 流程 (33)、持久授權書何時生效 (30)、持久授權書 常見問題 (26)、持久授權書 收費 (20)、綠色殯葬申請 (14)、遺產物業 轉名時間 (12)、遺產物業 轉名 (12)、持久授權書係咩？香港有邊啲機構有講解服務？(11)、遺產物業 轉名費用 (11)；頭 10 個全部 0 點擊。
 - 2026-12-21：Garrick 要求，改咗 hk-enduring-power-of-attorney.html 嘅 title 同 meta description（對準「持久授權書 申請／流程／何時生效／收費」查詢，簡介直接答幾時生效同 440 元），並喺 Search Console 再要求建立索引。下星期一比較呢篇嘅點擊／點閱率。
+- 2026-12-28（週一）：sitemap.xml 狀態仍係「無法擷取」（上次讀取 2026-12-07，已送出 0）。過去 28 日總點擊 32、曝光 2,731、平均點閱率 1.2%、平均排序 26.8（上週 28 日：點擊 14、曝光 1,079、排序 36.5）。已編入索引 49 頁、未編入 2 頁。頭 10 個查詢：驗屍報告要多久 (1 點擊／3)、持久授權書 申請 (43)、持久授權書 流程 (42)、持久授權書何時生效 (33)、持久授權書 常見問題 (27)、綠色殯葬申請 (26)、照顧者津貼 金額 (22)、人壽保險 死亡賠償金額 (21)、遺產物業 轉名手續 (20)、遺產物業 轉名時間 (19)；除第一個外全部 0 點擊。
+- EPA 標題追蹤：2026-12-28 7 日（12-20 至 12-26）點擊 0／曝光 39／點閱率 0%／排序 55.2；上一個 7 日（12-13 至 12-19，改標題前）點擊 0／曝光 44／點閱率 0%／排序 48.1。頭 5 個查詢：持久授權書何時生效 (10)、持久授權書 流程 (7)、持久授權書 申請 (7)、持久授權書 收費 (5)、持久授權書係咩？香港有邊啲機構有講解服務？(1)。網址審查：上次檢索 2026-12-21 晚上 10:14（改標題之後），已編入索引，Google 應已見到新標題；暫時未見改善，排序仲跌咗少少。
