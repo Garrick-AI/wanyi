@@ -62,3 +62,4 @@
 - [x] 長者綜援點申請：資格、資產上限、每月金額、離港寬限與離世後殮葬費津貼 — hk-cssa-elderly.html
 - [x] 傷殘津貼點申請：普通／高額傷殘津貼資格、醫生評估、金額與長者注意事項 — hk-disability-allowance.html
 - [x] 家人在職期間離世：長期服務金、僱員補償與未付工資點申請 — hk-employee-death-long-service-payment-compensation.html
+- [x] 公立醫院醫療費用減免點申請：2026 年入息資產上限、長者及綜援自動豁免、全年 1 萬元收費上限 — hk-public-hospital-medical-fee-waiver.html
