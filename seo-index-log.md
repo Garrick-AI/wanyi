@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2026-12-29：新文章 public-hospital-medical-fee-waiver 要求咗；elderly-health-care-voucher（12-21 要求）再查已入 Google（indexed）。12-22 嗰批聽日滿 7 日再查。
 2026-12-28：新文章 employee-death-long-service-payment-compensation 要求咗；FDH（12-20 要求）再查已入 Google（indexed）。概述頁：49 頁已編入索引、2 頁未編入。
 2026-12-27：新文章 disability-allowance 要求咗；其餘全部已 requested 或 indexed，未有超過 7 日要再查嘅（FDH 12-20 聽日再查）。
 2026-12-26：新文章 cssa-elderly 要求咗；shares-securities（12-19 要求）再查已入 Google（indexed）。
@@ -71,7 +72,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-death-outside-hong-kong-repatriation.html | indexed（2026-12-25 確認） |
 | hk-shares-securities-after-death.html | indexed |
 | hk-foreign-domestic-helper-employer-death.html | indexed（2026-12-28 確認） |
-| hk-elderly-health-care-voucher.html | requested 2026-12-21 |
+| hk-elderly-health-care-voucher.html | indexed（2026-12-29 確認） |
 | hk-old-age-living-allowance.html | requested 2026-12-22 |
 | hk-personal-emergency-link-elderly.html | requested 2026-12-23 |
 | hk-old-age-allowance.html | requested 2026-12-25 |
@@ -79,6 +80,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-cssa-elderly.html | requested 2026-12-26 |
 | hk-disability-allowance.html | requested 2026-12-27 |
 | hk-employee-death-long-service-payment-compensation.html | requested 2026-12-28 |
+| hk-public-hospital-medical-fee-waiver.html | requested 2026-12-29 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
