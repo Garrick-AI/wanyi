@@ -60,6 +60,7 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-cssa-elderly.html | done (pin-cssa-elderly.png) | done medium.com/p/d96a88eb8d92 | pending |
 | hk-disability-allowance.html | done (pin-disability-allowance.png) | done medium.com/p/a6cb9a9d9388 | pending |
 | hk-employee-death-long-service-payment-compensation.html | done (pin-long-service-payment.png) | done medium.com/p/1066679c5891 | pending |
+| hk-public-hospital-medical-fee-waiver.html | pending | pending | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
