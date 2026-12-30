@@ -63,3 +63,4 @@
 - [x] 傷殘津貼點申請：普通／高額傷殘津貼資格、醫生評估、金額與長者注意事項 — hk-disability-allowance.html
 - [x] 家人在職期間離世：長期服務金、僱員補償與未付工資點申請 — hk-employee-death-long-service-payment-compensation.html
 - [x] 公立醫院醫療費用減免點申請：2026 年入息資產上限、長者及綜援自動豁免、全年 1 萬元收費上限 — hk-public-hospital-medical-fee-waiver.html
+- [x] 買私營骨灰龕位要注意甚麼：查牌照、買賣協議、冷靜期與結業清灰安排 — hk-private-columbarium-niche-purchase.html
