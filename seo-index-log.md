@@ -73,14 +73,16 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-shares-securities-after-death.html | indexed |
 | hk-foreign-domestic-helper-employer-death.html | indexed（2026-12-28 確認） |
 | hk-elderly-health-care-voucher.html | indexed（2026-12-29 確認） |
-| hk-old-age-living-allowance.html | requested 2026-12-22 |
-| hk-personal-emergency-link-elderly.html | requested 2026-12-23 |
+| hk-old-age-living-allowance.html | requested 2026-12-22（12-31 再查仍未入） |
+| hk-personal-emergency-link-elderly.html | indexed（2026-12-31 確認） |
 | hk-old-age-allowance.html | requested 2026-12-25 |
 | hk-elderly-respite-service.html | requested 2026-12-25 |
 | hk-cssa-elderly.html | requested 2026-12-26 |
 | hk-disability-allowance.html | requested 2026-12-27 |
 | hk-employee-death-long-service-payment-compensation.html | requested 2026-12-28 |
 | hk-public-hospital-medical-fee-waiver.html | requested 2026-12-29 |
+| hk-private-columbarium-niche-purchase.html | requested 2026-12-31 |
+| hk-annuity-plan-death-benefit.html | requested 2026-12-31 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
