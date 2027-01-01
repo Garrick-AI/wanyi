@@ -65,15 +65,15 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-epa-attorney-duties-registration.html | indexed（2026-12-19 確認） |
 | hk-find-deceased-will.html | indexed（2026-12-20 確認） |
 | hk-utilities-telecom-accounts-after-death.html | indexed（2026-12-21 確認） |
-| hk-community-care-service-voucher.html | requested 2026-12-22（12-14 要求後仍未入，再要求） |
+| hk-community-care-service-voucher.html | requested 2027-01-01（12-14、12-22 要求後仍未入，再要求） |
 | hk-carer-allowance-elderly.html | indexed（2026-12-23 查已喺 Google） |
-| hk-reverse-mortgage-after-death.html | requested 2026-12-23（12-16 要求後仍未入：已檢索－目前尚未建立索引，再要求） |
+| hk-reverse-mortgage-after-death.html | requested 2027-01-01（12-16、12-23 要求後仍未入：已檢索－目前尚未建立索引，再要求） |
 | hk-inheritance-family-provision-claim.html | indexed（2026-12-25 確認） |
 | hk-death-outside-hong-kong-repatriation.html | indexed（2026-12-25 確認） |
 | hk-shares-securities-after-death.html | indexed |
 | hk-foreign-domestic-helper-employer-death.html | indexed（2026-12-28 確認） |
 | hk-elderly-health-care-voucher.html | indexed（2026-12-29 確認） |
-| hk-old-age-living-allowance.html | requested 2026-12-22（12-31 再查仍未入） |
+| hk-old-age-living-allowance.html | indexed（2027-01-01 確認） |
 | hk-personal-emergency-link-elderly.html | indexed（2026-12-31 確認） |
 | hk-old-age-allowance.html | requested 2026-12-25 |
 | hk-elderly-respite-service.html | requested 2026-12-25 |
@@ -83,6 +83,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-public-hospital-medical-fee-waiver.html | requested 2026-12-29 |
 | hk-private-columbarium-niche-purchase.html | requested 2026-12-31 |
 | hk-annuity-plan-death-benefit.html | requested 2026-12-31 |
+| hk-deceased-id-card-octopus.html | requested 2027-01-01 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
