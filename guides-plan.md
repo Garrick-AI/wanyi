@@ -65,3 +65,4 @@
 - [x] 公立醫院醫療費用減免點申請：2026 年入息資產上限、長者及綜援自動豁免、全年 1 萬元收費上限 — hk-public-hospital-medical-fee-waiver.html
 - [x] 買私營骨灰龕位要注意甚麼：查牌照、買賣協議、冷靜期與結業清灰安排 — hk-private-columbarium-niche-purchase.html
 - [x] 香港年金計劃：年金人離世後身故賠償點計、受益人點申請 — hk-annuity-plan-death-benefit.html
+- [x] 家人離世後身份證、八達通點處理：30 日內交回身份證（ROP 35a）與八達通退款 — hk-deceased-id-card-octopus.html
