@@ -63,6 +63,7 @@ The daily cross-post task reads this table, posts whatever is missing, and updat
 | hk-public-hospital-medical-fee-waiver.html | done (pin-hospital-fee-waiver.png) | done medium.com/p/e17b03be6d0d | pending |
 | hk-private-columbarium-niche-purchase.html | done (pin-columbarium-niche.png) | done medium.com/p/9f105015cdc2 | pending |
 | hk-annuity-plan-death-benefit.html | done (pin-annuity-plan.png) | done medium.com/p/081d0fc18295 | pending |
+| hk-deceased-id-card-octopus.html | pending | pending | pending |
 
 Handbook pins (not guides): pin-handbook-zh.png and pin-handbook-en.png, both done.
 
