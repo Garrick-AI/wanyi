@@ -1,6 +1,7 @@
 # Google 索引要求紀錄
 
 Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審查 →「要求建立索引」。Google 每日大約只准 10 個，每日排程最多做 8 個。
+2027-01-02：新文章 private-elderly-home-checklist 要求咗；12-25 嗰批 5 頁再查：old-age-allowance 已入 Google；civil-service-pension、guardianship-board-order、elderly-respite（Google 無法辨識的網址）同 deceased-credit-card-debt（已檢索－尚未建立索引）仍未入，再要求。共要求 5 個，冇撞配額。
 2026-12-29：新文章 public-hospital-medical-fee-waiver 要求咗；elderly-health-care-voucher（12-21 要求）再查已入 Google（indexed）。12-22 嗰批聽日滿 7 日再查。
 2026-12-28：新文章 employee-death-long-service-payment-compensation 要求咗；FDH（12-20 要求）再查已入 Google（indexed）。概述頁：49 頁已編入索引、2 頁未編入。
 2026-12-27：新文章 disability-allowance 要求咗；其餘全部已 requested 或 indexed，未有超過 7 日要再查嘅（FDH 12-20 聽日再查）。
@@ -29,10 +30,10 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-advance-medical-directive.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-after-death-checklist.html | indexed（已喺 Google） |
 | hk-bank-account-after-death.html | indexed（2026-12-14 再查已喺 Google） |
-| hk-civil-service-pension-after-death.html | requested 2026-12-25（12-09、12-17 要求後仍未入：Google 無法辨識的網址，再要求） |
+| hk-civil-service-pension-after-death.html | requested 2027-01-02（12-09、12-17、12-25 要求後仍未入：Google 無法辨識的網址，再要求） |
 | hk-columbarium-niche-and-green-burial.html | indexed（2026-12-17 確認） |
 | hk-coroner-reportable-death.html | indexed（2026-12-17 確認） |
-| hk-deceased-credit-card-debt.html | requested 2026-12-25（12-09、12-17 要求後仍未入：已檢索－目前尚未建立索引，再要求） |
+| hk-deceased-credit-card-debt.html | requested 2027-01-02（12-09、12-17、12-25 要求後仍未入：已檢索－目前尚未建立索引，再要求） |
 | hk-dementia-early-legal-financial-planning.html | indexed（2026-12-17 確認） |
 | hk-epa-witness-doctor-solicitor.html | indexed（2026-12-16 確認） |
 | hk-digital-legacy.html | indexed（2026-12-17 確認） |
@@ -41,7 +42,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-funeral-arrangements.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-grant-of-probate.html | indexed（2026-12-22 確認） |
 | hk-guardian-for-children-in-will.html | indexed（2026-12-18 確認） |
-| hk-guardianship-board-order.html | requested 2026-12-25（12-10、12-18 要求後仍未入：Google 無法辨識的網址，再要求） |
+| hk-guardianship-board-order.html | requested 2027-01-02（12-10、12-18、12-25 要求後仍未入：Google 無法辨識的網址，再要求） |
 | hk-hospital-admission-info.html | indexed（2026-12-18 確認） |
 | hk-how-to-make-a-will.html | indexed（2026-12-14 再查已喺 Google） |
 | hk-important-family-documents.html | indexed（2026-12-18 確認） |
@@ -75,8 +76,8 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-elderly-health-care-voucher.html | indexed（2026-12-29 確認） |
 | hk-old-age-living-allowance.html | indexed（2027-01-01 確認） |
 | hk-personal-emergency-link-elderly.html | indexed（2026-12-31 確認） |
-| hk-old-age-allowance.html | requested 2026-12-25 |
-| hk-elderly-respite-service.html | requested 2026-12-25 |
+| hk-old-age-allowance.html | indexed（2027-01-02 再查已喺 Google） |
+| hk-elderly-respite-service.html | requested 2027-01-02（12-25 要求後仍未入：Google 無法辨識的網址，再要求） |
 | hk-cssa-elderly.html | requested 2026-12-26 |
 | hk-disability-allowance.html | requested 2026-12-27 |
 | hk-employee-death-long-service-payment-compensation.html | requested 2026-12-28 |
@@ -84,6 +85,7 @@ Search Console（內置瀏覽器，garrickc106@gmail.com 已登入）網址審�
 | hk-private-columbarium-niche-purchase.html | requested 2026-12-31 |
 | hk-annuity-plan-death-benefit.html | requested 2026-12-31 |
 | hk-deceased-id-card-octopus.html | requested 2027-01-01 |
+| hk-private-elderly-home-checklist.html | requested 2027-01-02 |
 | index.html | indexed（2026-12-14 再查已喺 Google） |
 
 ## 每週 Search Console 小結
