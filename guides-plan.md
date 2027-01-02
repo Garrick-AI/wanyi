@@ -66,3 +66,4 @@
 - [x] 買私營骨灰龕位要注意甚麼：查牌照、買賣協議、冷靜期與結業清灰安排 — hk-private-columbarium-niche-purchase.html
 - [x] 香港年金計劃：年金人離世後身故賠償點計、受益人點申請 — hk-annuity-plan-death-benefit.html
 - [x] 家人離世後身份證、八達通點處理：30 日內交回身份證（ROP 35a）與八達通退款 — hk-deceased-id-card-octopus.html
+- [x] 私營安老院點揀：查牌照、定罪紀錄、收費表、入住協議與 30 日加價通知 — hk-private-elderly-home-checklist.html
